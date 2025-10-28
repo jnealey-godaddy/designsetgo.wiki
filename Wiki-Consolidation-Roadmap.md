@@ -1,8 +1,8 @@
 # Wiki Consolidation Roadmap
 
 **Status**: 🚧 In Progress
-**Completion**: 30% (6 of 20 pages complete)
-**Last Updated**: October 27, 2025
+**Completion**: 40% (8 of 20 pages complete)
+**Last Updated**: October 27, 2025 (Evening Update)
 
 ---
 
@@ -16,7 +16,7 @@ This roadmap tracks the migration and consolidation of DesignSetGo documentation
 
 ## Progress Tracker
 
-### ✅ Phase 1: Foundation (COMPLETE - 30%)
+### ✅ Phase 1: Foundation (COMPLETE - 100%)
 
 | Page | Status | Source | Notes |
 |------|--------|--------|-------|
@@ -29,14 +29,14 @@ This roadmap tracks the migration and consolidation of DesignSetGo documentation
 
 ---
 
-### 📋 Phase 2: Block Guides (0% - High Priority)
+### 📋 Phase 2: Block Guides (29% - High Priority)
 
 Create comprehensive guides for each block with screenshots and examples.
 
 | Page | Status | Estimated Time | Priority |
 |------|--------|---------------|----------|
-| **Container-Block** | ⏳ Pending | 1 hour | P0 |
-| **Tabs-Block** | ⏳ Pending | 1 hour | P0 |
+| **Container-Block** | ✅ Complete | 1 hour ✓ | P0 |
+| **Tabs-Block** | ✅ Complete | 1 hour ✓ | P0 |
 | **Accordion-Block** | ⏳ Pending | 45 min | P0 |
 | **Counter-Block** | ⏳ Pending | 45 min | P1 |
 | **Icon-Block** | ⏳ Pending | 45 min | P1 |
@@ -187,11 +187,11 @@ Create API documentation and reference materials.
 | Phase | Pages | Time | Status |
 |-------|-------|------|--------|
 | Phase 1: Foundation | 6 pages | ✅ 3 hours (DONE) | 100% |
-| Phase 2: Block Guides | 7 pages | ⏳ 5 hours | 0% |
+| Phase 2: Block Guides | 7 pages | ⏳ 3 hours remaining | 29% (2/7) |
 | Phase 3: Developer Docs | 6 pages | ⏳ 6.5 hours | 0% |
 | Phase 4: Reference | 4 pages | ⏳ 4 hours | 0% |
 | Phase 5: Contributing | 2 pages | ⏳ 45 min | 0% |
-| **Total** | **25 pages** | **19.25 hours** | **30%** |
+| **Total** | **25 pages** | **17.25 hours** | **40%** |
 
 ---
 
