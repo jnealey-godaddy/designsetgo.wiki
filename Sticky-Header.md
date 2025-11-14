@@ -192,16 +192,16 @@ Your site must be using:
 
 The following CSS classes are automatically applied:
 
-- `.dsg-scrolled` - Added when page is scrolled
-- `.dsg-scroll-down` - Added when scrolling down
-- `.dsg-scroll-up` - Added when scrolling up
-- `.dsg-sticky-shadow-small` - Small shadow effect
-- `.dsg-sticky-shadow-medium` - Medium shadow effect
-- `.dsg-sticky-shadow-large` - Large shadow effect
-- `.dsg-sticky-shrink` - Shrink effect enabled
-- `.dsg-sticky-hide-on-scroll-down` - Hide on scroll enabled
-- `.dsg-sticky-bg-on-scroll` - Background change enabled
-- `.dsg-sticky-mobile-disabled` - Mobile disabled
+- `.dsgo-scrolled` - Added when page is scrolled
+- `.dsgo-scroll-down` - Added when scrolling down
+- `.dsgo-scroll-up` - Added when scrolling up
+- `.dsgo-sticky-shadow-small` - Small shadow effect
+- `.dsgo-sticky-shadow-medium` - Medium shadow effect
+- `.dsgo-sticky-shadow-large` - Large shadow effect
+- `.dsgo-sticky-shrink` - Shrink effect enabled
+- `.dsgo-sticky-hide-on-scroll-down` - Hide on scroll enabled
+- `.dsgo-sticky-bg-on-scroll` - Background change enabled
+- `.dsgo-sticky-mobile-disabled` - Mobile disabled
 
 ### CSS Custom Properties
 
@@ -209,10 +209,10 @@ You can customize the sticky header using these CSS variables:
 
 ```css
 :root {
-  --dsg-sticky-header-z-index: 100;
-  --dsg-sticky-header-transition-speed: 0.3s;
-  --dsg-sticky-scale-amount: 0.8;
-  --dsg-sticky-scroll-bg-color: rgba(255, 255, 255, 0.95);
+  --dsgo-sticky-header-z-index: 100;
+  --dsgo-sticky-header-transition-speed: 0.3s;
+  --dsgo-sticky-scale-amount: 0.8;
+  --dsgo-sticky-scroll-bg-color: rgba(255, 255, 255, 0.95);
 }
 ```
 

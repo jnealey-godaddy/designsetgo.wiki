@@ -486,7 +486,7 @@ Full keyboard support for accessibility:
 The Accordion block includes proper ARIA markup:
 
 ```html
-<div class="dsg-accordion">
+<div class="dsgo-accordion">
   <button
     aria-expanded="true"
     aria-controls="panel-1"
@@ -653,7 +653,7 @@ Add structured data for better SEO:
 Add custom CSS for better UX:
 
 ```css
-.dsg-accordion-item[aria-expanded="true"] {
+.dsgo-accordion-item[aria-expanded="true"] {
   scroll-margin-top: 100px; /* Offset for fixed header */
 }
 ```
@@ -661,7 +661,7 @@ Add custom CSS for better UX:
 ### Custom Animation Duration
 
 ```css
-.dsg-accordion-panel {
+.dsgo-accordion-panel {
   transition-duration: 500ms; /* Slower animation */
 }
 ```

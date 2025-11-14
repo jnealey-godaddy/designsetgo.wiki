@@ -226,15 +226,15 @@ When you hide a block on any device, a small badge appears in the top-right corn
 Frontend CSS classes (applied to saved blocks):
 
 ```css
-.dsg-hide-desktop  /* Hides on desktop (≥1024px) */
-.dsg-hide-tablet   /* Hides on tablet (768-1023px) */
-.dsg-hide-mobile   /* Hides on mobile (<768px) */
+.dsgo-hide-desktop  /* Hides on desktop (≥1024px) */
+.dsgo-hide-tablet   /* Hides on tablet (768-1023px) */
+.dsgo-hide-mobile   /* Hides on mobile (<768px) */
 ```
 
 Editor CSS classes (only in editor):
 
 ```css
-.dsg-has-responsive-visibility  /* Block has visibility settings */
+.dsgo-has-responsive-visibility  /* Block has visibility settings */
 ```
 
 ### How It Works
@@ -277,21 +277,21 @@ Three attributes are added to every block:
 ```scss
 // Mobile: < 768px
 @media (max-width: 767px) {
-  .dsg-hide-mobile {
+  .dsgo-hide-mobile {
     display: none !important;
   }
 }
 
 // Tablet: 768px - 1023px
 @media (min-width: 768px) and (max-width: 1023px) {
-  .dsg-hide-tablet {
+  .dsgo-hide-tablet {
     display: none !important;
   }
 }
 
 // Desktop: ≥ 1024px
 @media (min-width: 1024px) {
-  .dsg-hide-desktop {
+  .dsgo-hide-desktop {
     display: none !important;
   }
 }

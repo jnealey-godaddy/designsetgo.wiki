@@ -578,8 +578,8 @@ Container block supports CSS variables:
 
 ```css
 /* In theme or custom CSS */
-.dsg-container {
-  --dsg-gap: clamp(1rem, 3vw, 3rem);
+.dsgo-container {
+  --dsgo-gap: clamp(1rem, 3vw, 3rem);
 }
 ```
 

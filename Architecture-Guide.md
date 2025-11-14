@@ -367,12 +367,12 @@ export default function ContainerEdit({ attributes, setAttributes }) {
   // 2. Get block props
   // ========================================
   const blockProps = useBlockProps({
-    className: 'dsg-container',
+    className: 'dsgo-container',
   });
 
   const innerBlocksProps = useInnerBlocksProps(
     {
-      className: 'dsg-container__inner',
+      className: 'dsgo-container__inner',
       style: innerStyles,
     },
     {
@@ -420,11 +420,11 @@ export default function ContainerSave({ attributes }) {
   // 2. Use .save() variants
   // ========================================
   const blockProps = useBlockProps.save({
-    className: 'dsg-container',
+    className: 'dsgo-container',
   });
 
   const innerBlocksProps = useInnerBlocksProps.save({
-    className: 'dsg-container__inner',
+    className: 'dsgo-container__inner',
     style: innerStyles,
   });
 
@@ -596,14 +596,14 @@ public function register_blocks() {
 /**
  * Title: Hero Section with Container
  * Slug: designsetgo/hero/container-hero
- * Categories: dsg-hero
+ * Categories: dsgo-hero
  * Description: Full-width hero section with video background
  * Keywords: hero, header, banner, video
  */
 
 return array(
   'title'      => __( 'Hero Section with Container', 'designsetgo' ),
-  'categories' => array( 'dsg-hero' ),
+  'categories' => array( 'dsgo-hero' ),
   'keywords'   => array( 'hero', 'header', 'banner' ),
   'content'    => '<!-- wp:designsetgo/container {"layoutType":"stack",...} -->
     <div class="wp-block-designsetgo-container">
@@ -626,7 +626,7 @@ class Loader {
 
   public function register_pattern_categories() {
     register_block_pattern_category(
-      'dsg-hero',
+      'dsgo-hero',
       array( 'label' => __( 'DesignSetGo - Hero', 'designsetgo' ) )
     );
   }

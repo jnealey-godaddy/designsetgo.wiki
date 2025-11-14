@@ -1086,7 +1086,7 @@ test.describe( 'Container Block', () => {
     await page.click( 'text=Grid' );
 
     // Verify grid is active
-    await expect( page.locator( '.dsg-container--grid' ) ).toBeVisible();
+    await expect( page.locator( '.dsgo-container--grid' ) ).toBeVisible();
   } );
 } );
 ```

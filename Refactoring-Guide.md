@@ -305,12 +305,12 @@ export default function ContainerEdit({ attributes, setAttributes }) {
   // Get block props
   // ========================================
   const blockProps = useBlockProps({
-    className: 'dsg-container',
+    className: 'dsgo-container',
   });
 
   const innerBlocksProps = useInnerBlocksProps(
     {
-      className: 'dsg-container__inner',
+      className: 'dsgo-container__inner',
       style: innerStyles,
     },
     {

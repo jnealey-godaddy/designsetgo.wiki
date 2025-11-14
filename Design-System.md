@@ -164,9 +164,9 @@ border-color: var(--wp--preset--color--success);
 
 **Still supported** for backwards compatibility:
 
-- `--wp--preset--color--dsg-primary` (#2563eb - Blue)
-- `--wp--preset--color--dsg-secondary` (#7c3aed - Purple)
-- `--wp--preset--color--dsg-accent` (#f59e0b - Orange)
+- `--wp--preset--color--dsgo-primary` (#2563eb - Blue)
+- `--wp--preset--color--dsgo-secondary` (#7c3aed - Purple)
+- `--wp--preset--color--dsgo-accent` (#f59e0b - Orange)
 
 **Recommendation:** Use TT5 semantic colors for new blocks.
 
@@ -505,7 +505,7 @@ const containerStyles = {
 ### Tabs Block Example
 
 ```scss
-.dsg-tabs {
+.dsgo-tabs {
   // Default colors from design system
   --tabs-background: var(--wp--preset--color--base);
   --tabs-text: var(--wp--preset--color--contrast);
@@ -576,7 +576,7 @@ const containerStyles = {
 
 **Old:**
 ```css
-background: var(--wp--preset--color--dsg-primary);
+background: var(--wp--preset--color--dsgo-primary);
 ```
 
 **New:**
@@ -588,12 +588,12 @@ background: var(--wp--preset--color--accent-2);
 
 | Legacy | TT5 Semantic |
 |--------|--------------|
-| `dsg-primary` | `accent-2` |
-| `dsg-secondary` | `accent-3` |
-| `dsg-accent` | `accent-4` |
-| `dsg-success` | `success` |
-| `dsg-warning` | `warning` |
-| `dsg-error` | `error` |
+| `dsgo-primary` | `accent-2` |
+| `dsgo-secondary` | `accent-3` |
+| `dsgo-accent` | `accent-4` |
+| `dsgo-success` | `success` |
+| `dsgo-warning` | `warning` |
+| `dsgo-error` | `error` |
 
 **Note:** Legacy colors still work (backwards compatible), but TT5 semantic colors are recommended for new development.
 

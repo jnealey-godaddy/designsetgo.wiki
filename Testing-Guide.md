@@ -359,7 +359,7 @@ test.describe('Container Block', () => {
 
     // Verify grid class applied
     const block = page.locator('[data-type="designsetgo/container"]');
-    await expect(block).toHaveClass(/dsg-layout-grid/);
+    await expect(block).toHaveClass(/dsgo-layout-grid/);
   });
 
   test('saves and loads correctly', async ({ editor, page }) => {
@@ -411,7 +411,7 @@ test('renders correctly on frontend', async ({ page }) => {
   await page.goto(postUrl);
 
   // Verify grid layout
-  const container = page.locator('.dsg-container');
+  const container = page.locator('.dsgo-container');
   await expect(container).toHaveCSS('display', 'grid');
   await expect(container).toHaveCSS('grid-template-columns', /repeat\(3/);
 
@@ -436,7 +436,7 @@ test('responsive grid works on mobile', async ({ page, browser }) => {
   await mobilePage.goto(postUrl);
 
   // Verify mobile columns applied
-  const container = mobilePage.locator('.dsg-container');
+  const container = mobilePage.locator('.dsgo-container');
   await expect(container).toHaveCSS('grid-template-columns', '1fr');
 
   await mobileContext.close();
@@ -500,7 +500,7 @@ test.describe('Container Block Accessibility', () => {
     await injectAxe(page);
 
     // Check accessibility (WCAG 2.1 AA)
-    await checkA11y(page, '.dsg-container', {
+    await checkA11y(page, '.dsgo-container', {
       detailedReport: true,
       detailedReportOptions: {
         html: true,
