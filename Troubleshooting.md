@@ -1,208 +1,360 @@
-# DesignSetGo - Troubleshooting Guide
+# Troubleshooting Guide - DesignSetGo
 
-## Blocks Not Appearing in Editor
+Common issues and their solutions for DesignSetGo WordPress plugin development.
 
-If you don't see DesignSetGo blocks in the block inserter, follow these steps:
+---
 
-### 1. Verify Plugin is Activated
+## Build Issues
 
-```bash
-# Access your WordPress container
-npx wp-env run cli wp plugin list
+### npm run build hangs indefinitely
 
-# You should see:
-# designsetgo | active
-```
+**Symptoms:**
+- `npm run build` starts but never completes
+- Webpack process appears stuck (no output or progress)
+- High CPU usage from webpack/node process
 
-If not active, activate it:
+**Root Cause:**
+Corrupted webpack cache in `node_modules/.cache` or stale wp-env WordPress files.
 
-```bash
-npx wp-env run cli wp plugin activate designsetgo
-```
-
-### 2. Check for PHP Errors
+**Solution:**
 
 ```bash
-# Check WordPress debug log
-npx wp-env run cli wp eval 'echo ABSPATH;'
-npx wp-env logs wordpress | grep -i error
-```
+# Quick fix: Clean cache and rebuild
+npm run build:clean
 
-### 3. Verify Plugin Structure
-
-The plugin directory should be at:
-```
-/var/www/html/wp-content/plugins/designsetgo/
-```
-
-Check with:
-```bash
-npx wp-env run cli ls -la /var/www/html/wp-content/plugins/designsetgo/
-```
-
-### 4. Verify Build Files Exist
-
-```bash
-# Check that block files were built
-ls -la build/blocks/container/
-
-# You should see:
-# - block.json
-# - index.js
-# - index.css
-# - style-index.css
-```
-
-### 5. Check Block Registration
-
-```bash
-# List all registered blocks
-npx wp-env run cli wp block list | grep designsetgo
-
-# You should see:
-# designsetgo/container
-```
-
-### 6. Clear WordPress Cache
-
-```bash
-# Restart WordPress environment
-npx wp-env stop
-npx wp-env start
-```
-
-### 7. Check Browser Console
-
-1. Open WordPress editor
-2. Open browser DevTools (F12)
-3. Go to Console tab
-4. Look for any JavaScript errors related to "designsetgo"
-
-### 8. Verify the Plugin is in the Right Location
-
-If you're using `wp-env`, the current directory is automatically mapped as a plugin. Make sure you're running wp-env from the project root:
-
-```bash
-# Should be in /path/to/designsetgo/
-pwd
-
-# Start wp-env from here
-npx wp-env start
-```
-
-### 9. Manual Plugin Check
-
-Visit WordPress admin:
-1. Go to http://localhost:8888/wp-admin
-2. Navigate to Plugins
-3. Look for "DesignSetGo"
-4. Click "Activate" if not already active
-
-### 10. Create a Test Post
-
-1. Go to Posts → Add New
-2. Click the (+) button to add a block
-3. Search for "Container"
-4. You should see "Container" with the DesignSetGo category
-
-## Common Issues
-
-### Issue: "The plugin does not have a valid header"
-
-**Solution:** Make sure `designsetgo.php` is in the root of the plugin directory with proper headers.
-
-### Issue: "Parse error" or "Fatal error"
-
-**Solution:** Check PHP version:
-```bash
-npx wp-env run cli php -v
-# Should be PHP 8.0 or higher
-```
-
-### Issue: "Block validation error"
-
-**Solution:** This happens when block attributes change. Clear the block and try again, or check browser console for details.
-
-### Issue: Styles not loading
-
-**Solution:** Rebuild the plugin:
-```bash
-npm run build
-npx wp-env stop
-npx wp-env start
-```
-
-## Debugging Mode
-
-Enable WordPress debugging by adding to `.wp-env.override.json`:
-
-```json
-{
-  "config": {
-    "WP_DEBUG": true,
-    "WP_DEBUG_LOG": true,
-    "WP_DEBUG_DISPLAY": true,
-    "SCRIPT_DEBUG": true
-  }
-}
-```
-
-Then restart:
-```bash
-npx wp-env stop
-npx wp-env start
-```
-
-## Check Plugin Health
-
-Run this command to verify everything:
-
-```bash
-# Check if plugin files exist
-ls -la designsetgo.php includes/ src/ build/
-
-# Check PHP syntax
-find includes -name "*.php" -exec php -l {} \;
-
-# Check if blocks are registered
-npx wp-env run cli wp block list | grep designsetgo
-
-# Check plugin status
-npx wp-env run cli wp plugin list --status=active
-```
-
-## Still Having Issues?
-
-1. **Check GitHub Issues:** https://github.com/yourusername/designsetgo/issues
-2. **Create a New Issue:** Include:
-   - WordPress version
-   - PHP version
-   - Browser and version
-   - Console errors (if any)
-   - Steps to reproduce
-
-## Quick Reset
-
-If all else fails, do a complete reset:
-
-```bash
-# Stop environment
-npx wp-env stop
-
-# Clean everything
-npx wp-env clean all
-
-# Rebuild
+# Or manually:
+npm run clean:cache
 npm run build
 
-# Start fresh
-npx wp-env start
-
-# Activate plugin
-npx wp-env run cli wp plugin activate designsetgo
-
-# Verify
-npx wp-env run cli wp block list | grep designsetgo
+# Nuclear option: Clean everything
+npm run clean:all
+npm install
+npm run build
 ```
 
-This should show your DesignSetGo blocks!
+**Prevention:**
+- The `postinstall` script now auto-clears cache after `npm install`
+- CI automatically clears cache before builds
+- Use `npm run build:clean` if you suspect cache issues
+
+**Why it happens:**
+- Interrupted builds can corrupt webpack cache
+- 117 entry points (large codebase) stresses caching
+- Node v24 (very new) may have edge cases
+
+---
+
+### Build is slow (>10 seconds)
+
+**Expected Performance:**
+- Normal build: 3-5 seconds
+- First build after cache clear: 8-12 seconds
+- With 117 entry points, anything >15 seconds is abnormal
+
+**Solutions:**
+
+```bash
+# Increase Node memory (if you have RAM)
+NODE_OPTIONS="--max-old-space-size=8192" npm run build
+
+# Use webpack bundle analyzer to find bloat
+npm run build:analyze
+
+# Disable code splitting temporarily (debug)
+# Edit webpack.config.js: optimization.splitChunks = false
+```
+
+---
+
+### PHPStan hanging or using too much memory
+
+**Symptoms:**
+- `composer run-script analyse` hangs
+- PHP process uses >2GB RAM
+
+**Solution:**
+
+```bash
+# Run with lower level (faster, less strict)
+vendor/bin/phpstan analyse --level=3
+
+# Increase memory limit
+php -d memory_limit=4G vendor/bin/phpstan analyse
+
+# Skip problematic paths
+# Edit phpstan.neon and add to excludePaths
+```
+
+---
+
+### Jest tests hang or fail
+
+**Symptoms:**
+- `npm run test:unit` never completes
+- Tests timeout after 60 seconds
+
+**Solutions:**
+
+```bash
+# Run with --no-cache
+npm run test:unit -- --no-cache
+
+# Run single test file
+npm run test:unit -- path/to/test.test.js
+
+# Clear Jest cache
+npx jest --clearCache
+```
+
+---
+
+## WordPress Environment Issues
+
+### wp-env won't start
+
+**Symptoms:**
+- `npm run wp-env:start` fails
+- Docker containers not starting
+- Port conflicts (8888 already in use)
+
+**Solutions:**
+
+```bash
+# Clean and restart
+npm run wp-env:clean
+npm run wp-env:start
+
+# Check Docker
+docker ps  # See running containers
+docker system prune  # Clean up unused containers
+
+# Check port 8888
+lsof -i :8888  # See what's using port 8888
+```
+
+---
+
+### Plugin not showing in WordPress admin
+
+**Symptoms:**
+- Plugin appears in `wp plugin list` but not in admin
+- Activation fails silently
+
+**Solutions:**
+
+```bash
+# Rebuild and restart wp-env
+npm run build
+npm run wp-env:stop
+npm run wp-env:start
+
+# Check for PHP errors
+npx wp-env run cli wp plugin activate designsetgo --debug
+
+# Check wp-env logs
+npx wp-env logs
+```
+
+---
+
+## Dependency Issues
+
+### npm install fails
+
+**Solutions:**
+
+```bash
+# Clear npm cache
+npm cache clean --force
+rm -rf node_modules package-lock.json
+npm install
+
+# Use legacy peer deps (if peer dependency conflicts)
+npm install --legacy-peer-deps
+```
+
+---
+
+### composer install fails
+
+**Solutions:**
+
+```bash
+# Clear composer cache
+composer clear-cache
+
+# Update composer
+composer self-update
+
+# Install with verbose output
+composer install -vvv
+```
+
+---
+
+## Git/Pre-commit Issues
+
+### Pre-commit hook fails
+
+**Symptoms:**
+- Commit blocked by linting errors
+- Hook hangs or times out
+
+**Solutions:**
+
+```bash
+# Pre-commit hooks are non-blocking by design
+# They show warnings but allow commits
+
+# Skip hooks if needed (not recommended)
+git commit --no-verify -m "message"
+
+# Fix linting issues
+npm run lint:js -- --fix
+npm run lint:css -- --fix
+composer run-script lint:fix
+```
+
+---
+
+## Performance Issues
+
+### Editor is slow in browser
+
+**Symptoms:**
+- Block insertion lags
+- Typing has delay
+- Browser DevTools shows warnings
+
+**Debug:**
+
+```bash
+# Build with bundle analyzer
+npm run build:analyze
+# Opens browser with bundle visualization
+
+# Check for large assets
+ls -lh build/ | sort -k5 -h
+
+# Run Lighthouse audit
+npx lighthouse http://localhost:8888 --view
+```
+
+---
+
+## CI/CD Issues
+
+### CI builds fail but local works
+
+**Common causes:**
+
+1. **Missing environment:** CI uses PHP 8.0, 8.1, 8.2 matrix
+   ```bash
+   # Test locally with specific PHP version
+   composer install --ignore-platform-reqs
+   ```
+
+2. **Cache issues:** CI clears cache, you might have stale cache
+   ```bash
+   npm run clean:all
+   npm install
+   npm run build
+   ```
+
+3. **WordPress version mismatch:** CI tests WP 6.4-latest
+   ```bash
+   # Test locally with specific WP version
+   # Edit .wp-env.json: "core": "WordPress/WordPress#6.4"
+   npm run wp-env:clean
+   npm run wp-env:start
+   ```
+
+---
+
+### PHPStan fails in CI but passes locally
+
+**Likely cause:** Different PHP versions
+
+```bash
+# Check your local PHP version
+php --version
+
+# CI uses PHP 8.0, 8.1, 8.2
+# Test with Docker to match CI environment
+docker run -v $(pwd):/app -w /app php:8.2-cli composer run-script analyse
+```
+
+---
+
+## Quick Diagnostic Commands
+
+```bash
+# Check versions
+node --version  # Should be 18.x, 20.x, or 22.x
+npm --version   # Should be 8.x or higher
+php --version   # Should be 8.0+
+composer --version
+
+# Check disk space (large caches can fill disk)
+du -sh node_modules/.cache
+du -sh .wp-env
+
+# Check for hanging processes
+ps aux | grep -i "webpack\|wp-scripts\|phpstan"
+
+# Kill hanging processes
+pkill -9 -f "webpack|wp-scripts|phpstan"
+
+# Check git status
+git status
+git log --oneline -5
+```
+
+---
+
+## Getting Help
+
+If you're still stuck:
+
+1. **Search Issues:** Check [GitHub Issues](https://github.com/jnealey88/designsetgo/issues)
+2. **Check Logs:**
+   - Build: Look for errors in `npm run build` output
+   - PHP: Check `npx wp-env logs`
+   - Browser: Open DevTools console (F12)
+3. **Clean Slate:**
+   ```bash
+   npm run clean:all
+   rm -rf vendor
+   npm install
+   composer install
+   npm run build
+   ```
+
+---
+
+## Prevention Checklist
+
+✅ **Daily:**
+- Pull latest changes before starting work
+- Run `npm run build` to verify setup
+
+✅ **Weekly:**
+- Run `npm run clean:cache` to prevent cache buildup
+- Update dependencies: `npm outdated` and `composer outdated`
+
+✅ **Before PR:**
+- Run `npm run build:clean` to ensure clean build
+- Test in fresh wp-env: `npm run wp-env:clean && npm run wp-env:start`
+- Run all linters: `npm run lint:js && npm run lint:css && composer run-script lint`
+
+---
+
+**Last Updated:** 2025-11-23
+**Plugin Version:** 1.2.0
+**Node Version:** 18.x-24.x
+**PHP Version:** 7.4-8.2
+**WordPress Version:** 6.0+
+
+---
+
+> *Auto-generated from [`docs/TROUBLESHOOTING.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/TROUBLESHOOTING.md). To update, edit the source file and changes will sync on next push to main.*
