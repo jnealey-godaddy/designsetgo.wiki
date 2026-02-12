@@ -117,6 +117,9 @@
 - [Scroll Accordion Stacking Notes](Audits-Scroll-Accordion-Stacking-Notes)
 - [Security Review 1.2.1](Audits-Security-Review-1.2.1)
 
+### Plans
+- [2026 02 11 Icon Search Aliases Design](Plans-2026-02-11-Icon-Search-Aliases-Design)
+
 ---
 
 **[GitHub](https://github.com/jnealey88/designsetgo)** | **[Report Issue](https://github.com/jnealey88/designsetgo/issues)**
