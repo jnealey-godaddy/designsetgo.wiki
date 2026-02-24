@@ -81,4 +81,4 @@ The **Icon Button Block** is an enhanced version of the standard button. It comb
 
 ---
 
-> *Auto-generated from [`docs/blocks/ICON-BUTTON.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/ICON-BUTTON.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/ICON-BUTTON.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/ICON-BUTTON.md). To update, edit the source file and changes will sync on next push to main.*

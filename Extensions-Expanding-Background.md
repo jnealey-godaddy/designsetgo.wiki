@@ -160,4 +160,4 @@ To preview:
 
 ---
 
-> *Auto-generated from [`docs/extensions/EXPANDING-BACKGROUND.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/EXPANDING-BACKGROUND.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/EXPANDING-BACKGROUND.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/EXPANDING-BACKGROUND.md). To update, edit the source file and changes will sync on next push to main.*

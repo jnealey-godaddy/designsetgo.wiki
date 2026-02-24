@@ -81,4 +81,4 @@ Highlight key terms or features within paragraphs.
 
 ---
 
-> *Auto-generated from [`docs/blocks/PILL.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/PILL.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/PILL.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/PILL.md). To update, edit the source file and changes will sync on next push to main.*

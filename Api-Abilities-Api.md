@@ -1385,8 +1385,8 @@ All endpoints live under `/wp-json/wp-abilities/v1`. Authentication is required 
 
 ## Support
 
-- **Documentation:** [https://github.com/yourrepo/designsetgo/docs](https://github.com/jnealey88/designsetgo/tree/main/docs/api/docs/)
-- **Issues:** [https://github.com/yourrepo/designsetgo/issues](https://github.com/jnealey88/designsetgo/tree/main/docs/api/issues)
+- **Documentation:** [https://github.com/yourrepo/designsetgo/docs](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/api/docs/)
+- **Issues:** [https://github.com/yourrepo/designsetgo/issues](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/api/issues)
 - **WordPress Abilities API Handbook:** [https://developer.wordpress.org/apis/abilities-api/](https://developer.wordpress.org/apis/abilities-api/)
 
 ---
@@ -1411,4 +1411,4 @@ DesignSetGo's Abilities API integration is built on:
 
 ---
 
-> *Auto-generated from [`docs/api/ABILITIES-API.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/api/ABILITIES-API.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/api/ABILITIES-API.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/api/ABILITIES-API.md). To update, edit the source file and changes will sync on next push to main.*

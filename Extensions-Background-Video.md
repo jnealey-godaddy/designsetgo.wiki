@@ -97,4 +97,4 @@ Subtle background video of happy customers with quote overlays.
 
 ---
 
-> *Auto-generated from [`docs/extensions/BACKGROUND-VIDEO.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/BACKGROUND-VIDEO.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/BACKGROUND-VIDEO.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/BACKGROUND-VIDEO.md). To update, edit the source file and changes will sync on next push to main.*

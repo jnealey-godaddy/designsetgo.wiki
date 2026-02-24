@@ -697,4 +697,4 @@ git commit -m "fix: address lint issues from overlay header implementation"
 
 ---
 
-> *Auto-generated from [`docs/plans/2026-02-14-overlay-header-design.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/plans/2026-02-14-overlay-header-design.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/plans/2026-02-14-overlay-header-design.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/plans/2026-02-14-overlay-header-design.md). To update, edit the source file and changes will sync on next push to main.*

@@ -32,4 +32,4 @@ Implemented several fixes to make the Scroll Accordion block behave like a deck 
 
 ---
 
-> *Auto-generated from [`docs/audits/scroll-accordion-stacking-notes.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/scroll-accordion-stacking-notes.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/scroll-accordion-stacking-notes.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/scroll-accordion-stacking-notes.md). To update, edit the source file and changes will sync on next push to main.*

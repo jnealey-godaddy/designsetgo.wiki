@@ -743,9 +743,9 @@ A: Select the Slider block and in the toolbar, choose "Full Width" alignment. Or
 ---
 
 **Need Help?**
-- [GitHub Issues](https://github.com/jnealey88/designsetgo/issues) - Report bugs
-- [GitHub Discussions](https://github.com/jnealey88/designsetgo/discussions) - Ask questions
-- [Documentation](https://github.com/jnealey88/designsetgo/wiki) - Full wiki
+- [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues) - Report bugs
+- [GitHub Discussions](https://github.com/jnealey-godaddy/designsetgo/discussions) - Ask questions
+- [Documentation](https://github.com/jnealey-godaddy/designsetgo/wiki) - Full wiki
 
 ---
 
@@ -755,4 +755,4 @@ A: Select the Slider block and in the toolbar, choose "Full Width" alignment. Or
 
 ---
 
-> *Auto-generated from [`docs/blocks/SLIDER.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/SLIDER.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/SLIDER.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/SLIDER.md). To update, edit the source file and changes will sync on next push to main.*

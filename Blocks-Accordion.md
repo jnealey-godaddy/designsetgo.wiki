@@ -137,4 +137,4 @@ A: Yes! Accordions work entirely with HTML/CSS/JS and are compatible with cachin
 
 ---
 
-> *Auto-generated from [`docs/blocks/ACCORDION.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/ACCORDION.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/ACCORDION.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/ACCORDION.md). To update, edit the source file and changes will sync on next push to main.*

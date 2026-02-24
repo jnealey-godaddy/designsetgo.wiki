@@ -963,9 +963,9 @@ Each block is compiled separately:
 ## Further Reading
 
 - [GETTING-STARTED.md](Getting-Started) - Setup guide
-- [CONTRIBUTING.md](https://github.com/jnealey88/designsetgo/blob/main/CONTRIBUTING.md) - Contribution workflow
-- [../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md) - Development patterns
-- [TESTING.md](https://github.com/jnealey88/designsetgo/blob/main/TESTING.md) - Testing guide
+- [CONTRIBUTING.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/CONTRIBUTING.md) - Contribution workflow
+- [../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md) - Development patterns
+- [TESTING.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/TESTING.md) - Testing guide
 - [Block Editor Handbook](https://developer.wordpress.org/block-editor/) - Official docs
 
 ---
@@ -974,4 +974,4 @@ Each block is compiled separately:
 
 ---
 
-> *Auto-generated from [`docs/ARCHITECTURE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/ARCHITECTURE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/ARCHITECTURE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/ARCHITECTURE.md). To update, edit the source file and changes will sync on next push to main.*

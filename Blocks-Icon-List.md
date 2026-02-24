@@ -786,9 +786,9 @@ Grid layout uses CSS Grid, supported in all modern browsers.
 ---
 
 **Need Help?**
-- [GitHub Issues](https://github.com/jnealey88/designsetgo/issues) - Report bugs
-- [GitHub Discussions](https://github.com/jnealey88/designsetgo/discussions) - Ask questions
-- [Documentation](https://github.com/jnealey88/designsetgo/wiki) - Full wiki
+- [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues) - Report bugs
+- [GitHub Discussions](https://github.com/jnealey-godaddy/designsetgo/discussions) - Ask questions
+- [Documentation](https://github.com/jnealey-godaddy/designsetgo/wiki) - Full wiki
 
 ---
 
@@ -798,4 +798,4 @@ Grid layout uses CSS Grid, supported in all modern browsers.
 
 ---
 
-> *Auto-generated from [`docs/blocks/ICON-LIST.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/ICON-LIST.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/ICON-LIST.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/ICON-LIST.md). To update, edit the source file and changes will sync on next push to main.*

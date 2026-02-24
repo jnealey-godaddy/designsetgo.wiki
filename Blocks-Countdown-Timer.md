@@ -108,4 +108,4 @@ Create urgency for special offers. Use **Compact** layout. Show minutes and seco
 
 ---
 
-> *Auto-generated from [`docs/blocks/COUNTDOWN-TIMER.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/COUNTDOWN-TIMER.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/COUNTDOWN-TIMER.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/COUNTDOWN-TIMER.md). To update, edit the source file and changes will sync on next push to main.*

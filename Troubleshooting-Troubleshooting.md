@@ -209,4 +209,4 @@ This should show your DesignSetGo blocks!
 
 ---
 
-> *Auto-generated from [`docs/troubleshooting/TROUBLESHOOTING.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/troubleshooting/TROUBLESHOOTING.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/troubleshooting/TROUBLESHOOTING.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/troubleshooting/TROUBLESHOOTING.md). To update, edit the source file and changes will sync on next push to main.*

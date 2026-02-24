@@ -124,4 +124,4 @@
 
 ---
 
-**[GitHub](https://github.com/jnealey88/designsetgo)** | **[Report Issue](https://github.com/jnealey88/designsetgo/issues)**
+**[GitHub](https://github.com/jnealey-godaddy/designsetgo)** | **[Report Issue](https://github.com/jnealey-godaddy/designsetgo/issues)**

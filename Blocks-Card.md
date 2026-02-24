@@ -106,4 +106,4 @@ Use **Background** layout with overlay. Add compelling headline and CTA for land
 
 ---
 
-> *Auto-generated from [`docs/blocks/CARD.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/CARD.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/CARD.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/CARD.md). To update, edit the source file and changes will sync on next push to main.*

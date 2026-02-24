@@ -89,4 +89,4 @@ Release: The plugin is technically ready for production/release, pending the doc
 
 ---
 
-> *Auto-generated from [`docs/audits/ANTIGRAVITY-AUDIT.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/ANTIGRAVITY-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/ANTIGRAVITY-AUDIT.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/ANTIGRAVITY-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*

@@ -89,4 +89,4 @@ Left-aligned sidebar, all text blocks start left-aligned.
 
 ---
 
-> *Auto-generated from [`docs/extensions/TEXT-ALIGNMENT-INHERITANCE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/TEXT-ALIGNMENT-INHERITANCE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/TEXT-ALIGNMENT-INHERITANCE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/TEXT-ALIGNMENT-INHERITANCE.md). To update, edit the source file and changes will sync on next push to main.*

@@ -384,8 +384,8 @@ add_filter( 'designsetgo/custom_css_output', function( $css ) {
 
 ## Support
 
-For questions or issues related to these filters, please [open an issue](https://github.com/jnealey88/designsetgo/issues) on GitHub.
+For questions or issues related to these filters, please [open an issue](https://github.com/jnealey-godaddy/designsetgo/issues) on GitHub.
 
 ---
 
-> *Auto-generated from [`docs/patterns/CUSTOM-CSS-FILTERS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/patterns/CUSTOM-CSS-FILTERS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/patterns/CUSTOM-CSS-FILTERS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/patterns/CUSTOM-CSS-FILTERS.md). To update, edit the source file and changes will sync on next push to main.*

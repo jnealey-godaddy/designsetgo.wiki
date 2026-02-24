@@ -34,4 +34,4 @@ A curated alias map in `svg-icons.js` that maps ~250 alternative names to canoni
 
 ---
 
-> *Auto-generated from [`docs/plans/2026-02-11-icon-search-aliases-design.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/plans/2026-02-11-icon-search-aliases-design.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/plans/2026-02-11-icon-search-aliases-design.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/plans/2026-02-11-icon-search-aliases-design.md). To update, edit the source file and changes will sync on next push to main.*

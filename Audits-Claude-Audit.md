@@ -1268,8 +1268,8 @@ If you have questions about any findings in this review, please reference the sp
 - [SECURITY-REVIEW.md](SECURITY-REVIEW.md) - Comprehensive security audit
 - [CHANGELOG.md](CHANGELOG.md) - Version history
 - [.claude/CLAUDE.md](.claude/CLAUDE.md) - Quick development reference
-- [docs/](https://github.com/jnealey88/designsetgo/tree/main/docs/audits/docs/) - Comprehensive developer documentation
+- [docs/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/audits/docs/) - Comprehensive developer documentation
 
 ---
 
-> *Auto-generated from [`docs/audits/CLAUDE-AUDIT.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/CLAUDE-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/CLAUDE-AUDIT.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/CLAUDE-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*

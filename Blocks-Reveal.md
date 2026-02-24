@@ -704,9 +704,9 @@ A: Use a Grid or Columns block, add Reveal blocks inside each cell, and set a mi
 ---
 
 **Need Help?**
-- [GitHub Issues](https://github.com/jnealey88/designsetgo/issues) - Report bugs
-- [GitHub Discussions](https://github.com/jnealey88/designsetgo/discussions) - Ask questions
-- [Documentation](https://github.com/jnealey88/designsetgo/wiki) - Full wiki
+- [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues) - Report bugs
+- [GitHub Discussions](https://github.com/jnealey-godaddy/designsetgo/discussions) - Ask questions
+- [Documentation](https://github.com/jnealey-godaddy/designsetgo/wiki) - Full wiki
 
 ---
 
@@ -716,4 +716,4 @@ A: Use a Grid or Columns block, add Reveal blocks inside each cell, and set a mi
 
 ---
 
-> *Auto-generated from [`docs/blocks/REVEAL.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/REVEAL.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/REVEAL.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/REVEAL.md). To update, edit the source file and changes will sync on next push to main.*

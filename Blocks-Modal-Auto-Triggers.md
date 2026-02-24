@@ -413,4 +413,4 @@ File an issue on GitHub or consult the main plugin documentation.
 
 ---
 
-> *Auto-generated from [`docs/blocks/modal/MODAL-AUTO-TRIGGERS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/modal/MODAL-AUTO-TRIGGERS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/modal/MODAL-AUTO-TRIGGERS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/modal/MODAL-AUTO-TRIGGERS.md). To update, edit the source file and changes will sync on next push to main.*

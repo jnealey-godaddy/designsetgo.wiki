@@ -68,4 +68,4 @@ This extension adds its attribute to all blocks (unless excluded via the Block E
 
 ---
 
-> *Auto-generated from [`docs/extensions/GRID-MOBILE-ORDER.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/GRID-MOBILE-ORDER.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/GRID-MOBILE-ORDER.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/GRID-MOBILE-ORDER.md). To update, edit the source file and changes will sync on next push to main.*

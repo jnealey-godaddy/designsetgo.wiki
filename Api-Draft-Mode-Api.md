@@ -556,4 +556,4 @@ The following CSS classes are added for styling:
 
 ---
 
-> *Auto-generated from [`docs/api/DRAFT-MODE-API.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/api/DRAFT-MODE-API.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/api/DRAFT-MODE-API.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/api/DRAFT-MODE-API.md). To update, edit the source file and changes will sync on next push to main.*

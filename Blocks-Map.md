@@ -91,4 +91,4 @@ For API key creation: [Google Maps Platform](https://developers.google.com/maps/
 
 ---
 
-> *Auto-generated from [`docs/blocks/MAP.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/MAP.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/MAP.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/MAP.md). To update, edit the source file and changes will sync on next push to main.*

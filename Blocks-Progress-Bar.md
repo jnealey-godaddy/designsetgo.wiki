@@ -187,11 +187,11 @@ Progress Bar: 85% completion
 ---
 
 **Need Help?**
-- [GitHub Issues](https://github.com/jnealey88/designsetgo/issues)
-- [GitHub Discussions](https://github.com/jnealey88/designsetgo/discussions)
+- [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues)
+- [GitHub Discussions](https://github.com/jnealey-godaddy/designsetgo/discussions)
 
 *Last Updated: 2025-11-19 | DesignSetGo v1.0.0 | WordPress 6.4+*
 
 ---
 
-> *Auto-generated from [`docs/blocks/PROGRESS-BAR.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/PROGRESS-BAR.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/PROGRESS-BAR.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/PROGRESS-BAR.md). To update, edit the source file and changes will sync on next push to main.*

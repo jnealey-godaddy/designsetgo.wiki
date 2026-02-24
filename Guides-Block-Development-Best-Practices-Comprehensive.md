@@ -2538,4 +2538,4 @@ This is a living document. Found a best practice we missed? Submit a PR to impro
 
 ---
 
-> *Auto-generated from [`docs/guides/BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/guides/BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/guides/BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/guides/BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md). To update, edit the source file and changes will sync on next push to main.*

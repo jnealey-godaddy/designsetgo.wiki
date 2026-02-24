@@ -126,4 +126,4 @@ A: Check if you used `vw` units for gaps. Use `px` or `rem` for consistency.
 
 ---
 
-> *Auto-generated from [`docs/blocks/GRID.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/GRID.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/GRID.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/GRID.md). To update, edit the source file and changes will sync on next push to main.*

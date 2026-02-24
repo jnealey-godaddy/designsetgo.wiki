@@ -280,4 +280,4 @@ git commit -m "fix: Address lint issues in block migrator"
 
 ---
 
-> *Auto-generated from [`docs/plans/2026-02-15-deactivation-block-migrator-design.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/plans/2026-02-15-deactivation-block-migrator-design.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/plans/2026-02-15-deactivation-block-migrator-design.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/plans/2026-02-15-deactivation-block-migrator-design.md). To update, edit the source file and changes will sync on next push to main.*

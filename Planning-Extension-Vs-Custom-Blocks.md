@@ -363,4 +363,4 @@ We should continue this pattern for all planned blocks unless they require truly
 
 ---
 
-> *Auto-generated from [`docs/planning/EXTENSION-VS-CUSTOM-BLOCKS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/planning/EXTENSION-VS-CUSTOM-BLOCKS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/planning/EXTENSION-VS-CUSTOM-BLOCKS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/planning/EXTENSION-VS-CUSTOM-BLOCKS.md). To update, edit the source file and changes will sync on next push to main.*

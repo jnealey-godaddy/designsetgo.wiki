@@ -494,4 +494,4 @@ This is the #1 issue causing editor/frontend inconsistencies in WordPress block 
 
 ---
 
-> *Auto-generated from [`docs/guides/WORDPRESS-BLOCK-EDITOR-BEST-PRACTICES.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/guides/WORDPRESS-BLOCK-EDITOR-BEST-PRACTICES.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/guides/WORDPRESS-BLOCK-EDITOR-BEST-PRACTICES.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/guides/WORDPRESS-BLOCK-EDITOR-BEST-PRACTICES.md). To update, edit the source file and changes will sync on next push to main.*

@@ -257,4 +257,4 @@ Disable AJAX to use traditional form submission. Useful for:
 
 ---
 
-> *Auto-generated from [`docs/blocks/FORM-BUILDER.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/FORM-BUILDER.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/FORM-BUILDER.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/FORM-BUILDER.md). To update, edit the source file and changes will sync on next push to main.*

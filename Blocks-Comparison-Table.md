@@ -175,4 +175,4 @@ CSS class applied: `dsgo-comparison-table--responsive-stack`
 
 ---
 
-> *Auto-generated from [`docs/blocks/COMPARISON-TABLE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/COMPARISON-TABLE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/COMPARISON-TABLE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/COMPARISON-TABLE.md). To update, edit the source file and changes will sync on next push to main.*

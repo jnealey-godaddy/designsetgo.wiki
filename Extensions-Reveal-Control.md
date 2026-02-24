@@ -110,4 +110,4 @@ Result: Clean card by default, full details on hover.
 
 ---
 
-> *Auto-generated from [`docs/extensions/REVEAL-CONTROL.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/REVEAL-CONTROL.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/REVEAL-CONTROL.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/REVEAL-CONTROL.md). To update, edit the source file and changes will sync on next push to main.*

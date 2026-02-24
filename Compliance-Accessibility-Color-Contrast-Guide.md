@@ -479,4 +479,4 @@ To add contrast validation to existing blocks:
 
 ---
 
-> *Auto-generated from [`docs/compliance/ACCESSIBILITY-COLOR-CONTRAST-GUIDE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/compliance/ACCESSIBILITY-COLOR-CONTRAST-GUIDE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/compliance/ACCESSIBILITY-COLOR-CONTRAST-GUIDE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/compliance/ACCESSIBILITY-COLOR-CONTRAST-GUIDE.md). To update, edit the source file and changes will sync on next push to main.*

@@ -103,7 +103,7 @@ if ( ! wp_verify_nonce( $nonce, 'wp_rest' ) ) {
 #### 5. **Path Traversal Protection** ⭐⭐⭐⭐⭐
 
 **Status:** Perfect
-**File:** [includes/patterns/class-loader.php:91-96](https://github.com/jnealey88/designsetgo/blob/main/includes/patterns/class-loader.php#L91-L96)
+**File:** [includes/patterns/class-loader.php:91-96](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/patterns/class-loader.php#L91-L96)
 **Implementation:** Uses `realpath()` with directory validation
 
 ```php
@@ -117,7 +117,7 @@ if ( ! $real_file || ! $real_dir || strpos( $real_file, $real_dir ) !== 0 ) {
 #### 6. **Email Header Injection Prevention** ⭐⭐⭐⭐⭐
 
 **Status:** Excellent
-**File:** [includes/blocks/class-form-handler.php:670-674](https://github.com/jnealey88/designsetgo/blob/main/includes/blocks/class-form-handler.php#L670-L674)
+**File:** [includes/blocks/class-form-handler.php:670-674](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/blocks/class-form-handler.php#L670-L674)
 **Protection:** Strips newlines from all email headers
 
 #### 7. **Enterprise-Grade Form Security** ⭐⭐⭐⭐⭐
@@ -190,7 +190,7 @@ The plugin implements advanced performance techniques rarely seen in typical Wor
 #### 1. **Conditional Asset Loading** ⭐⭐⭐⭐⭐
 
 **Status:** Excellent
-**File:** [includes/class-assets.php:121-187](https://github.com/jnealey88/designsetgo/blob/main/includes/class-assets.php#L121-L187)
+**File:** [includes/class-assets.php:121-187](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/class-assets.php#L121-L187)
 **Features:**
 - Only loads assets when DesignSetGo blocks are present
 - Object cache for block detection
@@ -200,7 +200,7 @@ The plugin implements advanced performance techniques rarely seen in typical Wor
 #### 2. **Critical CSS Optimization** ⭐⭐⭐⭐⭐
 
 **Status:** Excellent
-**File:** [includes/class-assets.php:316-383](https://github.com/jnealey88/designsetgo/blob/main/includes/class-assets.php#L316-L383)
+**File:** [includes/class-assets.php:316-383](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/class-assets.php#L316-L383)
 **Features:**
 - Critical CSS inlined for above-the-fold blocks (grid, row, icon, pill)
 - Non-critical CSS deferred using media attribute trick
@@ -221,7 +221,7 @@ The plugin implements advanced performance techniques rarely seen in typical Wor
 #### 3. **Code Splitting & Tree Shaking** ⭐⭐⭐⭐⭐
 
 **Status:** Excellent
-**File:** [webpack.config.js](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/webpack.config.js)
+**File:** [webpack.config.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/webpack.config.js)
 **Features:**
 - Icon library code splitting
 - Tree shaking enabled (`usedExports: true`)
@@ -284,7 +284,7 @@ Per-Block Average:         ~8.2 KB (385KB ÷ 47 blocks)
 **Effort:** 2-3 hours
 **Priority:** Medium
 
-**Note:** TODOs in [includes/class-icon-injector.php](https://github.com/jnealey88/designsetgo/blob/main/includes/class-icon-injector.php) and [webpack.config.js](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/webpack.config.js) indicate this cleanup is ready to perform.
+**Note:** TODOs in [includes/class-icon-injector.php](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/class-icon-injector.php) and [webpack.config.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/webpack.config.js) indicate this cleanup is ready to perform.
 
 #### 2. **CSS Bundle Optimization** (Low Priority)
 
@@ -318,7 +318,7 @@ The codebase demonstrates professional-grade development practices with clean ar
 
 **Status:** Perfect
 **Evidence:** PHPCS configured with WordPress-Core rules
-**File:** [phpcs.xml](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/phpcs.xml)
+**File:** [phpcs.xml](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/phpcs.xml)
 **Compliance:** 0 errors, 0 warnings
 
 #### 2. **Documentation Quality** ⭐⭐⭐⭐⭐
@@ -615,8 +615,8 @@ export default function Edit(props) {
 #### 2. **TODO Comments** (Low Priority)
 
 **Files:**
-- [webpack.config.js:145](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/webpack.config.js#L145)
-- [includes/class-icon-injector.php:116](https://github.com/jnealey88/designsetgo/blob/main/includes/class-icon-injector.php#L116)
+- [webpack.config.js:145](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/webpack.config.js#L145)
+- [includes/class-icon-injector.php:116](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/class-icon-injector.php#L116)
 
 **Issue:** "TODO: Remove this once all blocks are converted to lazy loading."
 
@@ -726,7 +726,7 @@ if ( ! current_user_can( 'manage_options' ) ) {
 
 **Status:** Comprehensive
 **Coverage:** All form fields validated by type
-**File:** [includes/blocks/class-form-handler.php:376-417](https://github.com/jnealey88/designsetgo/blob/main/includes/blocks/class-form-handler.php#L376-L417)
+**File:** [includes/blocks/class-form-handler.php:376-417](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/blocks/class-form-handler.php#L376-L417)
 
 **Types:** Email, URL, Phone, Number, Text, Textarea
 
@@ -743,7 +743,7 @@ if ( ! current_user_can( 'manage_options' ) ) {
 
 #### 1. **Form Submission Value Escaping**
 
-**File:** [includes/blocks/class-form-submissions.php:146](https://github.com/jnealey88/designsetgo/blob/main/includes/blocks/class-form-submissions.php#L146)
+**File:** [includes/blocks/class-form-submissions.php:146](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/blocks/class-form-submissions.php#L146)
 **Issue:** Line 146 uses `$value` directly (marked with phpcs:ignore)
 **Status:** Safe - value is pre-escaped based on type (lines 134-142)
 **Recommendation:** Consider refactoring to make escaping more explicit
@@ -751,7 +751,7 @@ if ( ! current_user_can( 'manage_options' ) ) {
 
 #### 2. **Timestamp Validation Documentation**
 
-**File:** [includes/blocks/class-form-handler.php:246](https://github.com/jnealey88/designsetgo/blob/main/includes/blocks/class-form-handler.php#L246)
+**File:** [includes/blocks/class-form-handler.php:246](https://github.com/jnealey-godaddy/designsetgo/blob/main/includes/blocks/class-form-handler.php#L246)
 **Issue:** JavaScript timestamp (milliseconds) compared to PHP time (seconds)
 **Status:** Handled correctly (multiplies PHP time by 1000)
 **Recommendation:** Add comment explaining the conversion
@@ -911,10 +911,10 @@ This demonstrates:
 **Highly Recommended (Quality):**
 
 1. **Refactor Large Edit.js Files** (4-5 days)
-   - Priority 1: [slider/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/slider/edit.js) (997 lines) - 1 day
-   - Priority 1: [card/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/card/edit.js) (829 lines) - 1 day
-   - Priority 1: [form-builder/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/form-builder/edit.js) (740 lines) - 1 day
-   - Priority 2: [grid/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/grid/edit.js) (502 lines) - 4 hours
+   - Priority 1: [slider/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/slider/edit.js) (997 lines) - 1 day
+   - Priority 1: [card/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/card/edit.js) (829 lines) - 1 day
+   - Priority 1: [form-builder/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/form-builder/edit.js) (740 lines) - 1 day
+   - Priority 2: [grid/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/grid/edit.js) (502 lines) - 4 hours
    - **Impact:** Much easier to maintain and test complex blocks
    - **Priority:** High (maintainability)
 
@@ -1197,10 +1197,10 @@ If you have questions about any findings in this consolidated review, please ref
 - [ANTIGRAVITY-AUDIT.md](Audits-Antigravity-Audit) - Original Antigravity audit
 - [CLAUDE-AUDIT.md](Audits-Claude-Audit) - Original Claude AI audit
 - [CURSOR-AUDIT.md](Audits-Cursor-Audit) - Original Cursor AI audit
-- [SECURITY-REVIEW.md](https://github.com/jnealey88/designsetgo/blob/main/SECURITY-REVIEW.md) - Detailed security analysis
-- [CHANGELOG.md](https://github.com/jnealey88/designsetgo/blob/main/CHANGELOG.md) - Version history
-- [.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md) - Quick development reference
-- [docs/](https://github.com/jnealey88/designsetgo/tree/main/docs/./) - Comprehensive developer documentation
+- [SECURITY-REVIEW.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/SECURITY-REVIEW.md) - Detailed security analysis
+- [CHANGELOG.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/CHANGELOG.md) - Version history
+- [.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md) - Quick development reference
+- [docs/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/./) - Comprehensive developer documentation
 
 ---
 
@@ -1213,4 +1213,4 @@ If you have questions about any findings in this consolidated review, please ref
 
 ---
 
-> *Auto-generated from [`docs/audits/COMPREHENSIVE-AUDIT.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/COMPREHENSIVE-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/COMPREHENSIVE-AUDIT.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/COMPREHENSIVE-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*

@@ -506,7 +506,7 @@ When converting a block from PanelColorSettings to ColorGradientSettingsDropdown
 ## Reference Blocks
 
 Blocks that have been migrated to this pattern:
-- ✅ Icon Button ([src/blocks/icon-button](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/icon-button))
+- ✅ Icon Button ([src/blocks/icon-button](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/icon-button))
 
 ## Related Documentation
 
@@ -516,4 +516,4 @@ Blocks that have been migrated to this pattern:
 
 ---
 
-> *Auto-generated from [`docs/patterns/COLOR-CONTROLS-PATTERN.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/patterns/COLOR-CONTROLS-PATTERN.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/patterns/COLOR-CONTROLS-PATTERN.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/patterns/COLOR-CONTROLS-PATTERN.md). To update, edit the source file and changes will sync on next push to main.*

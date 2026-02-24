@@ -316,7 +316,7 @@ git log --oneline -5
 
 If you're still stuck:
 
-1. **Search Issues:** Check [GitHub Issues](https://github.com/jnealey88/designsetgo/issues)
+1. **Search Issues:** Check [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues)
 2. **Check Logs:**
    - Build: Look for errors in `npm run build` output
    - PHP: Check `npx wp-env logs`
@@ -357,4 +357,4 @@ If you're still stuck:
 
 ---
 
-> *Auto-generated from [`docs/TROUBLESHOOTING.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/TROUBLESHOOTING.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/TROUBLESHOOTING.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/TROUBLESHOOTING.md). To update, edit the source file and changes will sync on next push to main.*

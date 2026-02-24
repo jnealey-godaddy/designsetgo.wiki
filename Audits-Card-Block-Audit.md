@@ -494,4 +494,4 @@ The Card block is well-built with excellent security practices and performance. 
 
 ---
 
-> *Auto-generated from [`docs/audits/CARD-BLOCK-AUDIT.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/CARD-BLOCK-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/CARD-BLOCK-AUDIT.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/CARD-BLOCK-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*

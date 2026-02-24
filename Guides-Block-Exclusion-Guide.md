@@ -253,8 +253,8 @@ If you encounter issues not resolved by exclusions:
 
 **Last Updated:** January 30, 2026
 **DSG Version:** 1.3.1+
-**For Questions:** [GitHub Issues](https://github.com/jnealey88/designsetgo/issues)
+**For Questions:** [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues)
 
 ---
 
-> *Auto-generated from [`docs/guides/BLOCK-EXCLUSION-GUIDE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/guides/BLOCK-EXCLUSION-GUIDE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/guides/BLOCK-EXCLUSION-GUIDE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/guides/BLOCK-EXCLUSION-GUIDE.md). To update, edit the source file and changes will sync on next push to main.*

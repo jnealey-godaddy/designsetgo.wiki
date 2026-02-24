@@ -82,4 +82,4 @@ Bounce or pulse CTA buttons to draw the eye.
 
 ---
 
-> *Auto-generated from [`docs/extensions/BLOCK-ANIMATIONS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/BLOCK-ANIMATIONS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/BLOCK-ANIMATIONS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/BLOCK-ANIMATIONS.md). To update, edit the source file and changes will sync on next push to main.*

@@ -555,4 +555,4 @@ If you have questions about any findings in this audit, please reference the spe
 
 ---
 
-> *Auto-generated from [`docs/audits/CURSOR-AUDIT.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/CURSOR-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/CURSOR-AUDIT.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/CURSOR-AUDIT.md). To update, edit the source file and changes will sync on next push to main.*

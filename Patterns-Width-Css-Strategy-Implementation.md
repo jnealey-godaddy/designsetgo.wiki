@@ -16,7 +16,7 @@ Implemented a comprehensive CSS width strategy for Section, Row, and Grid contai
 **Problem:** Extension was adding `constrainWidth` and `contentWidth` attributes to container blocks that already have these natively, causing duplicate inspector controls.
 
 **Solution:**
-- **File:** [src/extensions/max-width/index.js](https://github.com/jnealey88/designsetgo/blob/main/src/extensions/max-width/index.js)
+- **File:** [src/extensions/max-width/index.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/extensions/max-width/index.js)
 - Added container blocks to `EXCLUDED_BLOCKS` array:
   - `designsetgo/section`
   - `designsetgo/row`
@@ -33,7 +33,7 @@ Implemented a comprehensive CSS width strategy for Section, Row, and Grid contai
 **Problem:** Grid block was ignoring WordPress spacing settings (`style.spacing.blockGap`) and always using hard-coded fallbacks.
 
 **Solution:**
-- **Files:** [src/blocks/grid/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/grid/edit.js#L137), [src/blocks/grid/save.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/grid/save.js#L67)
+- **Files:** [src/blocks/grid/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/grid/edit.js#L137), [src/blocks/grid/save.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/grid/save.js#L67)
 - Added `style` attribute extraction
 - Implemented priority chain:
   ```javascript
@@ -56,9 +56,9 @@ Implemented a comprehensive CSS width strategy for Section, Row, and Grid contai
 
 **Solution:**
 - **Files:**
-  - [src/blocks/section/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/section/edit.js#L180)
-  - [src/blocks/row/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/row/edit.js#L228)
-  - [src/blocks/grid/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/grid/edit.js#L151)
+  - [src/blocks/section/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/section/edit.js#L180)
+  - [src/blocks/row/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/row/edit.js#L228)
+  - [src/blocks/grid/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/grid/edit.js#L151)
 - Standardized all edit.js to: `contentWidth || themeContentSize || '1140px'`
 - All save.js already use: `contentWidth || 'var(--wp--style--global--content-size, 1140px)'`
 
@@ -80,7 +80,7 @@ Implemented a comprehensive CSS width strategy for Section, Row, and Grid contai
 - How do Accordion/Tabs interact?
 
 **Solution:**
-- **File:** [src/styles/_utilities.scss](https://github.com/jnealey88/designsetgo/blob/main/src/styles/_utilities.scss#L112-L234)
+- **File:** [src/styles/_utilities.scss](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/styles/_utilities.scss#L112-L234)
 - Added comprehensive width strategy rules (123 lines)
 - Included in editor.scss for editor/frontend parity
 
@@ -343,4 +343,4 @@ Resolves issues #1, #3, #5 from WIDTH-LAYOUT-PATTERNS.md
 
 ---
 
-> *Auto-generated from [`docs/patterns/WIDTH-CSS-STRATEGY-IMPLEMENTATION.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/patterns/WIDTH-CSS-STRATEGY-IMPLEMENTATION.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/patterns/WIDTH-CSS-STRATEGY-IMPLEMENTATION.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/patterns/WIDTH-CSS-STRATEGY-IMPLEMENTATION.md). To update, edit the source file and changes will sync on next push to main.*

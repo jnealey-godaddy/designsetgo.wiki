@@ -167,4 +167,4 @@ This is expected behavior. Gradient text uses `background-clip: text`, which cli
 
 ---
 
-> *Auto-generated from [`docs/formats/TEXT-STYLE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/formats/TEXT-STYLE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/formats/TEXT-STYLE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/formats/TEXT-STYLE.md). To update, edit the source file and changes will sync on next push to main.*

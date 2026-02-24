@@ -258,4 +258,4 @@ A: Yes. Animations are driven entirely by client-side JavaScript and CSS, so the
 
 ---
 
-> *Auto-generated from [`docs/blocks/TIMELINE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/TIMELINE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/TIMELINE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/TIMELINE.md). To update, edit the source file and changes will sync on next push to main.*

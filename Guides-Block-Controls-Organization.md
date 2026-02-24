@@ -759,4 +759,4 @@ registerBlockStyle('designsetgo/icon', { name: 'style5' }); // ❌
 
 ---
 
-> *Auto-generated from [`docs/guides/BLOCK-CONTROLS-ORGANIZATION.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/guides/BLOCK-CONTROLS-ORGANIZATION.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/guides/BLOCK-CONTROLS-ORGANIZATION.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/guides/BLOCK-CONTROLS-ORGANIZATION.md). To update, edit the source file and changes will sync on next push to main.*

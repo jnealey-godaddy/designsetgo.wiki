@@ -371,4 +371,4 @@ This approach will make DesignSetGo more powerful while being lighter, faster, a
 
 ---
 
-> *Auto-generated from [`docs/planning/BLOCK-EXTENSION-STRATEGY.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/planning/BLOCK-EXTENSION-STRATEGY.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/planning/BLOCK-EXTENSION-STRATEGY.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/planning/BLOCK-EXTENSION-STRATEGY.md). To update, edit the source file and changes will sync on next push to main.*

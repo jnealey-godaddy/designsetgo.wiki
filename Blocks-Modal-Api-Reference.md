@@ -646,11 +646,11 @@ declare global {
 
 ---
 
-**Need Help?** [Open an issue](https://github.com/your-repo/designsetgo/issues) or check the [examples directory](https://github.com/jnealey88/designsetgo/tree/main/docs/blocks/examples/).
+**Need Help?** [Open an issue](https://github.com/your-repo/designsetgo/issues) or check the [examples directory](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/blocks/examples/).
 
 **Last Updated**: November 2024
 **Version**: 1.3.0
 
 ---
 
-> *Auto-generated from [`docs/blocks/modal/MODAL-API-REFERENCE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/modal/MODAL-API-REFERENCE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/modal/MODAL-API-REFERENCE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/modal/MODAL-API-REFERENCE.md). To update, edit the source file and changes will sync on next push to main.*

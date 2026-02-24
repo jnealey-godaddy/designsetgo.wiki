@@ -87,4 +87,4 @@ Constrain width of background-colored groups for emphasis.
 
 ---
 
-> *Auto-generated from [`docs/extensions/MAX-WIDTH.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/MAX-WIDTH.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/MAX-WIDTH.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/MAX-WIDTH.md). To update, edit the source file and changes will sync on next push to main.*

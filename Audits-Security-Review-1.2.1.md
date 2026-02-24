@@ -683,4 +683,4 @@ add_filter( 'designsetgo_trusted_proxies', function() {
 
 ---
 
-> *Auto-generated from [`docs/audits/SECURITY-REVIEW-1.2.1.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/audits/SECURITY-REVIEW-1.2.1.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/audits/SECURITY-REVIEW-1.2.1.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/audits/SECURITY-REVIEW-1.2.1.md). To update, edit the source file and changes will sync on next push to main.*

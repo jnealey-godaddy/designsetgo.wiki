@@ -1491,4 +1491,4 @@ Have a block idea not listed here? Submit via:
 
 ---
 
-> *Auto-generated from [`docs/planning/BLOCKS-FUTURE-IDEAS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/planning/BLOCKS-FUTURE-IDEAS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/planning/BLOCKS-FUTURE-IDEAS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/planning/BLOCKS-FUTURE-IDEAS.md). To update, edit the source file and changes will sync on next push to main.*

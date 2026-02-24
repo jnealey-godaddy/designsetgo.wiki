@@ -74,4 +74,4 @@ Large arrow or download icons.
 
 ---
 
-> *Auto-generated from [`docs/blocks/ICON.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/ICON.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/ICON.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/ICON.md). To update, edit the source file and changes will sync on next push to main.*

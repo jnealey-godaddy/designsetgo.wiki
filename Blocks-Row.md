@@ -239,8 +239,8 @@ Section (full-width, background color)
 
 ---
 
-*Version 1.0.0 | WordPress 6.4+ | [Report Issues](https://github.com/jnealey88/designsetgo/issues)*
+*Version 1.0.0 | WordPress 6.4+ | [Report Issues](https://github.com/jnealey-godaddy/designsetgo/issues)*
 
 ---
 
-> *Auto-generated from [`docs/blocks/ROW.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/ROW.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/ROW.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/ROW.md). To update, edit the source file and changes will sync on next push to main.*

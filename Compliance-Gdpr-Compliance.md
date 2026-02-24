@@ -478,7 +478,7 @@ Periodically review and clean up old submissions:
 
 For questions about GDPR compliance:
 
-- **Documentation:** See [SECURITY.md](https://github.com/jnealey88/designsetgo/blob/main/SECURITY.md) for security-related information
+- **Documentation:** See [SECURITY.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/SECURITY.md) for security-related information
 - **Privacy Tools:** Use WordPress's built-in privacy features (Tools menu)
 - **Data Requests:** Follow the procedures outlined in this guide
 
@@ -489,4 +489,4 @@ For questions about GDPR compliance:
 
 ---
 
-> *Auto-generated from [`docs/compliance/GDPR-COMPLIANCE.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/compliance/GDPR-COMPLIANCE.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/compliance/GDPR-COMPLIANCE.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/compliance/GDPR-COMPLIANCE.md). To update, edit the source file and changes will sync on next push to main.*

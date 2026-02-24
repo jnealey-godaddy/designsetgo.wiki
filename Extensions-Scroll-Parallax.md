@@ -183,4 +183,4 @@ The Scroll Parallax extension respects the `prefers-reduced-motion` media query:
 
 ---
 
-> *Auto-generated from [`docs/extensions/SCROLL-PARALLAX.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/SCROLL-PARALLAX.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/SCROLL-PARALLAX.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/SCROLL-PARALLAX.md). To update, edit the source file and changes will sync on next push to main.*

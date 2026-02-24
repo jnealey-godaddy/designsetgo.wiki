@@ -104,4 +104,4 @@ A: Set a minimum height on both Front and Back blocks.
 
 ---
 
-> *Auto-generated from [`docs/blocks/FLIP-CARD.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/FLIP-CARD.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/FLIP-CARD.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/FLIP-CARD.md). To update, edit the source file and changes will sync on next push to main.*

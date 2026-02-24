@@ -1115,4 +1115,4 @@ Each new block should be evaluated on:
 
 ---
 
-> *Auto-generated from [`docs/planning/BLOCKS-ROADMAP.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/planning/BLOCKS-ROADMAP.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/planning/BLOCKS-ROADMAP.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/planning/BLOCKS-ROADMAP.md). To update, edit the source file and changes will sync on next push to main.*

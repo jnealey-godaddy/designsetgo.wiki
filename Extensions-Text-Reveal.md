@@ -123,4 +123,4 @@ The Text Reveal extension respects the `prefers-reduced-motion` media query:
 
 ---
 
-> *Auto-generated from [`docs/extensions/TEXT-REVEAL.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/extensions/TEXT-REVEAL.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/extensions/TEXT-REVEAL.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/extensions/TEXT-REVEAL.md). To update, edit the source file and changes will sync on next push to main.*

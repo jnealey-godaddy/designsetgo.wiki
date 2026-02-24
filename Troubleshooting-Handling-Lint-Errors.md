@@ -126,4 +126,4 @@ If you accidentally remove a used import:
 
 ---
 
-> *Auto-generated from [`docs/troubleshooting/HANDLING-LINT-ERRORS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/troubleshooting/HANDLING-LINT-ERRORS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/troubleshooting/HANDLING-LINT-ERRORS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/troubleshooting/HANDLING-LINT-ERRORS.md). To update, edit the source file and changes will sync on next push to main.*

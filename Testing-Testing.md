@@ -141,8 +141,8 @@ tests/
 
 ### Configuration
 
-- **[playwright.config.js](https://github.com/jnealey88/designsetgo/blob/main/playwright.config.js)**: Main Playwright configuration
-- **[.claude/mcp.json](https://github.com/jnealey88/designsetgo/blob/main/.claude/mcp.json)**: MCP server configuration for Claude integration
+- **[playwright.config.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/playwright.config.js)**: Main Playwright configuration
+- **[.claude/mcp.json](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/mcp.json)**: MCP server configuration for Claude integration
 
 ## Writing Tests
 
@@ -288,7 +288,7 @@ MCP (Model Context Protocol) allows Claude Code to interact with Playwright for 
 
 ### Configuration
 
-The MCP server is configured in [.claude/mcp.json](https://github.com/jnealey88/designsetgo/blob/main/.claude/mcp.json):
+The MCP server is configured in [.claude/mcp.json](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/mcp.json):
 
 ```json
 {
@@ -519,4 +519,4 @@ jobs:
 
 ---
 
-> *Auto-generated from [`docs/testing/TESTING.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/testing/TESTING.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/testing/TESTING.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/testing/TESTING.md). To update, edit the source file and changes will sync on next push to main.*

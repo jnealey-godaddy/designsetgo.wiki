@@ -785,8 +785,8 @@ A: Check that you're setting colors in the right place:
 ---
 
 **Need Help?**
-- [GitHub Issues](https://github.com/jnealey88/designsetgo/issues) - Report bugs
-- [GitHub Discussions](https://github.com/jnealey88/designsetgo/discussions) - Ask questions
+- [GitHub Issues](https://github.com/jnealey-godaddy/designsetgo/issues) - Report bugs
+- [GitHub Discussions](https://github.com/jnealey-godaddy/designsetgo/discussions) - Ask questions
 
 ---
 
@@ -796,4 +796,4 @@ A: Check that you're setting colors in the right place:
 
 ---
 
-> *Auto-generated from [`docs/blocks/TABS.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/blocks/TABS.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/blocks/TABS.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/blocks/TABS.md). To update, edit the source file and changes will sync on next push to main.*

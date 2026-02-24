@@ -106,16 +106,16 @@ Video Background is now in the Styles tab, appearing right next to WordPress's n
 
 ### Files Modified
 
-1. **[src/blocks/container/edit.js](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/container/edit.js)**
+1. **[src/blocks/container/edit.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/container/edit.js)**
    - Moved Responsive Visibility from Styles to Settings
    - Moved Video Background from Settings to Styles
    - Added full color picker with opacity for overlay
    - Improved help text and UX
 
-2. **[src/blocks/container/block.json](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/container/block.json)**
+2. **[src/blocks/container/block.json](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/container/block.json)**
    - Changed `overlayColor` default from `rgba(0, 0, 0, 0.75)` to `rgba(0, 0, 0, 0.5)`
 
-3. **[src/blocks/container/style.scss](https://github.com/jnealey88/designsetgo/blob/main/src/blocks/container/style.scss)**
+3. **[src/blocks/container/style.scss](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/blocks/container/style.scss)**
    - Updated CSS default overlay color to match: `rgba(0, 0, 0, 0.5)`
 
 ## User Experience Improvements
@@ -185,4 +185,4 @@ Video Background is now in the Styles tab, appearing right next to WordPress's n
 
 ---
 
-> *Auto-generated from [`docs/guides/CONTROL-REORGANIZATION.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/guides/CONTROL-REORGANIZATION.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/guides/CONTROL-REORGANIZATION.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/guides/CONTROL-REORGANIZATION.md). To update, edit the source file and changes will sync on next push to main.*

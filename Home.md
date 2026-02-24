@@ -19,7 +19,7 @@ Complete reference documentation for developing blocks in the DesignSetGo WordPr
    - Build system
    - Data flow
 
-3. **[../CONTRIBUTING.md](https://github.com/jnealey88/designsetgo/blob/main/CONTRIBUTING.md)** - Contribution workflow
+3. **[../CONTRIBUTING.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/CONTRIBUTING.md)** - Contribution workflow
    - Code standards
    - Testing requirements
    - Pull request process
@@ -39,13 +39,13 @@ Complete reference documentation for developing blocks in the DesignSetGo WordPr
    - Common workflows and examples
    - Tips, tricks, and limitations
 
-2. **[../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md)** - Development patterns and context
+2. **[../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md)** - Development patterns and context
    - Critical patterns AI follows
    - WordPress best practices
    - Project-specific conventions
 
 3. **[BEST-PRACTICES-SUMMARY.md](Guides-Best-Practices-Summary)** - Quick reference
-4. **[BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)** - Block template to copy
+4. **[BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)** - Block template to copy
 
 ## 📁 Folder Organization
 
@@ -58,19 +58,19 @@ The documentation is organized into the following categories:
 
 ### Categorized Documentation
 
-#### [api/](https://github.com/jnealey88/designsetgo/tree/main/docs/api/)
+#### [api/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/api/)
 API references and technical documentation:
 - [ABILITIES-API-GUIDE.md](Api-Abilities-Api-Guide) - WordPress Abilities API integration guide
 - [ABILITIES-API.md](Api-Abilities-Api) - Core Abilities API reference
 - [DRAFT-MODE-API.md](Api-Draft-Mode-Api) - Draft Mode API reference
 - [INTERACTIVE-BLOCKS.md](Api-Interactive-Blocks) - Interactive block patterns
 
-#### [audits/](https://github.com/jnealey88/designsetgo/tree/main/docs/audits/)
+#### [audits/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/audits/)
 Block audits and analysis documents:
 - [CARD-BLOCK-AUDIT.md](Audits-Card-Block-Audit) - Card block audit and improvements
 - [scroll-accordion-stacking-notes.md](Audits-Scroll-Accordion-Stacking-Notes) - Scroll accordion analysis
 
-#### [blocks/](https://github.com/jnealey88/designsetgo/tree/main/docs/blocks/)
+#### [blocks/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/blocks/)
 User-facing documentation for blocks:
 
 **Container Blocks (3):**
@@ -114,7 +114,7 @@ User-facing documentation for blocks:
 **Forms (1):**
 - [FORM-BUILDER.md](Blocks-Form-Builder) - Complete form system (11 field types)
 
-#### [extensions/](https://github.com/jnealey88/designsetgo/tree/main/docs/extensions/)
+#### [extensions/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/extensions/)
 Documentation for all 15 block extensions that enhance any WordPress block:
 
 **Animation & Effects:**
@@ -142,12 +142,12 @@ Documentation for all 15 block extensions that enhance any WordPress block:
 - [CUSTOM-CSS.md](Extensions-Custom-Css) - Custom CSS per block
 - [TEXT-ALIGNMENT-INHERITANCE.md](Extensions-Text-Alignment-Inheritance) - Alignment inheritance
 
-#### [compliance/](https://github.com/jnealey88/designsetgo/tree/main/docs/compliance/)
+#### [compliance/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/compliance/)
 Accessibility and compliance documentation:
 - [ACCESSIBILITY-COLOR-CONTRAST-GUIDE.md](Compliance-Accessibility-Color-Contrast-Guide) - Color contrast standards
 - [GDPR-COMPLIANCE.md](Compliance-Gdpr-Compliance) - GDPR compliance guide
 
-#### [guides/](https://github.com/jnealey88/designsetgo/tree/main/docs/guides/)
+#### [guides/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/guides/)
 Development guides and best practices:
 - [AI-ASSISTED-DEVELOPMENT.md](Guides-Ai-Assisted-Development) - AI-assisted development guide
 - [BEST-PRACTICES-SUMMARY.md](Guides-Best-Practices-Summary) - Quick reference guide
@@ -156,7 +156,7 @@ Development guides and best practices:
 - [CONTROL-REORGANIZATION.md](Guides-Control-Reorganization) - Control reorganization strategies
 - [DESIGN-SYSTEM.md](Guides-Design-System) - Design system and tokens
 
-#### [patterns/](https://github.com/jnealey88/designsetgo/tree/main/docs/patterns/)
+#### [patterns/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/patterns/)
 Design patterns and architectural strategies:
 - [COLOR-CONTROLS-PATTERN.md](Patterns-Color-Controls-Pattern) - Color control patterns
 - [CUSTOM-CSS-FILTERS.md](Patterns-Custom-Css-Filters) - CSS filter patterns
@@ -164,7 +164,7 @@ Design patterns and architectural strategies:
 - [WIDTH-CSS-STRATEGY-IMPLEMENTATION.md](Patterns-Width-Css-Strategy-Implementation) - Width strategy implementation
 - [WIDTH-LAYOUT-PATTERNS.md](Patterns-Width-Layout-Patterns) - Layout width patterns
 
-#### [planning/](https://github.com/jnealey88/designsetgo/tree/main/docs/planning/)
+#### [planning/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/planning/)
 Roadmaps, strategy, and future planning:
 - [BLOCK-EXTENSION-STRATEGY.md](Planning-Block-Extension-Strategy) - Extension strategy
 - [BLOCKS-FUTURE-IDEAS.md](Planning-Blocks-Future-Ideas) - Future block ideas
@@ -173,16 +173,16 @@ Roadmaps, strategy, and future planning:
 - [JTBD.md](Planning-Jtbd) - Jobs to be Done framework
 - [ROADMAP.md](Planning-Roadmap) - Overall project roadmap
 
-#### [templates/](https://github.com/jnealey88/designsetgo/tree/main/docs/templates/)
+#### [templates/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/templates/)
 Code templates and boilerplate:
-- [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) - Block edit.js template
+- [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) - Block edit.js template
 
-#### [testing/](https://github.com/jnealey88/designsetgo/tree/main/docs/testing/)
+#### [testing/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/testing/)
 Testing documentation and strategies:
 - [TESTING-ABILITIES-API.md](Testing-Testing-Abilities-Api) - Abilities API testing
 - [TESTING.md](Testing-Testing) - General testing guide
 
-#### [troubleshooting/](https://github.com/jnealey88/designsetgo/tree/main/docs/troubleshooting/)
+#### [troubleshooting/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/troubleshooting/)
 Debugging and problem-solving guides:
 - [HANDLING-LINT-ERRORS.md](Troubleshooting-Handling-Lint-Errors) - Lint error solutions
 - [TROUBLESHOOTING.md](Troubleshooting-Troubleshooting) - General troubleshooting
@@ -218,7 +218,7 @@ Deep dive into project architecture and code organization:
 
 **When to use**: Understanding how the codebase works, onboarding to the project, or making architectural decisions.
 
-#### [../CONTRIBUTING.md](https://github.com/jnealey88/designsetgo/blob/main/CONTRIBUTING.md)
+#### [../CONTRIBUTING.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/CONTRIBUTING.md)
 Complete contribution guide and workflow:
 - **Development setup**: Prerequisites and step-by-step installation
 - **Project architecture**: Quick overview with links to detailed docs
@@ -250,7 +250,7 @@ Complete guide to AI-assisted development (how this plugin was built):
 ### Critical Patterns (Read First!)
 
 #### Color Controls - MOST IMPORTANT ⚠️
-**Location**: [../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md#color-controls---critical-pattern)
+**Location**: [../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md#color-controls---critical-pattern)
 
 **Rule**: ALWAYS use `ColorGradientSettingsDropdown`, NEVER use `PanelColorSettings`
 
@@ -302,7 +302,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
 - **Contains**: 15 major topics with real-world examples
 - **Read time**: 30-45 minutes
 
-#### [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)
+#### [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)
 - **Use for**: Starting point for new blocks
 - **Contains**: Fully commented template with all critical patterns
 - **Copy this file** when creating new blocks
@@ -325,7 +325,7 @@ Inspector controls organization:
 ## 🎯 Common Tasks
 
 ### Creating a New Block
-1. Copy [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) to `src/blocks/{block-name}/edit.js`
+1. Copy [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) to `src/blocks/{block-name}/edit.js`
 2. Update block.json with proper supports (see [WordPress Block Editor Best Practices](Guides-Wordpress-Block-Editor-Best-Practices))
 3. Implement save.js matching edit.js structure
 4. Add color controls using ColorGradientSettingsDropdown pattern
@@ -343,7 +343,7 @@ Inspector controls organization:
 3. Add `useMultipleOriginColorsAndGradients()` hook
 4. Replace PanelColorSettings with ColorGradientSettingsDropdown in Styles tab
 
-See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) for complete example.
+See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) for complete example.
 
 ### Refactoring Large Files
 1. Check file line count: `wc -l src/blocks/{block-name}/edit.js`
@@ -372,7 +372,7 @@ See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/
 ## 🔍 Finding Information
 
 ### "How do I add color controls?"
-→ [../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md#color-controls---critical-pattern) or [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)
+→ [../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md#color-controls---critical-pattern) or [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js)
 
 ### "What's the proper block structure?"
 → [BEST-PRACTICES-SUMMARY.md](Guides-Best-Practices-Summary) or [BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md](Guides-Block-Development-Best-Practices-Comprehensive)
@@ -390,7 +390,7 @@ See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/
 
 ### Beginner
 1. Read [BEST-PRACTICES-SUMMARY.md](Guides-Best-Practices-Summary) - Critical rules
-2. Copy [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) - Build first block
+2. Copy [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/templates/BLOCK-TEMPLATE-EDIT.js) - Build first block
 3. Read [WordPress Block Editor Best Practices](Guides-Wordpress-Block-Editor-Best-Practices) - Make it compatible
 
 ### Intermediate
@@ -401,13 +401,13 @@ See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey88/designsetgo/blob/main/
 ### Advanced
 1. Review [Block Extension Strategy](Planning-Block-Extension-Strategy) - Extension architecture
 2. Study [Color Controls Pattern](Patterns-Color-Controls-Pattern) - Advanced patterns
-3. Contribute patterns back to [../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md)
+3. Contribute patterns back to [../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md)
 
 ## 📝 Contributing to Documentation
 
 When you discover new patterns or best practices:
 
-1. **Critical patterns** → Add to [../.claude/CLAUDE.md](https://github.com/jnealey88/designsetgo/blob/main/.claude/CLAUDE.md)
+1. **Critical patterns** → Add to [../.claude/CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md)
 2. **Quick reference** → Add to [BEST-PRACTICES-SUMMARY.md](Guides-Best-Practices-Summary)
 3. **Deep explanations** → Add to [BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md](Guides-Block-Development-Best-Practices-Comprehensive)
 4. **Specialized topics** → Create new guide or update existing specialized guide in appropriate folder
@@ -420,4 +420,4 @@ When you discover new patterns or best practices:
 
 ---
 
-> *Auto-generated from [`docs/README.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/README.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/README.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/README.md). To update, edit the source file and changes will sync on next push to main.*

@@ -667,4 +667,4 @@ This can be shared with engineering and marketing without the full JTBD text.
 
 ---
 
-> *Auto-generated from [`docs/planning/JTBD.md`](https://github.com/jnealey88/designsetgo/blob/main/docs/planning/JTBD.md). To update, edit the source file and changes will sync on next push to main.*
+> *Auto-generated from [`docs/planning/JTBD.md`](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/planning/JTBD.md). To update, edit the source file and changes will sync on next push to main.*
