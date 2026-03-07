@@ -121,6 +121,7 @@
 - [2026 02 11 Icon Search Aliases Design](Plans-2026-02-11-Icon-Search-Aliases-Design)
 - [2026 02 14 Overlay Header Design](Plans-2026-02-14-Overlay-Header-Design)
 - [2026 02 15 Deactivation Block Migrator Design](Plans-2026-02-15-Deactivation-Block-Migrator-Design)
+- [2026 03 07 Icon Aliases Single Source](Plans-2026-03-07-Icon-Aliases-Single-Source)
 
 ---
 
