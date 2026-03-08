@@ -40,6 +40,7 @@
 - [Scroll Gallery](Blocks-Scroll-Gallery)
 - [Section](Blocks-Section)
 - [Slider](Blocks-Slider)
+- [Sticky Sections](Blocks-Sticky-Sections)
 - [Table Of Contents](Blocks-Table-Of-Contents)
 - [Tabs](Blocks-Tabs)
 - [Timeline](Blocks-Timeline)
