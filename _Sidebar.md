@@ -38,6 +38,7 @@
 - [Row](Blocks-Row)
 - [Scroll Accordion](Blocks-Scroll-Accordion)
 - [Scroll Gallery](Blocks-Scroll-Gallery)
+- [Scroll Slides](Blocks-Scroll-Slides)
 - [Section](Blocks-Section)
 - [Slider](Blocks-Slider)
 - [Sticky Sections](Blocks-Sticky-Sections)
