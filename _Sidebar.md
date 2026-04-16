@@ -112,6 +112,7 @@
 
 ### Audits
 - [Antigravity Audit](Audits-Antigravity-Audit)
+- [Block Editor Uiux Audit](Audits-Block-Editor-Uiux-Audit)
 - [Card Block Audit](Audits-Card-Block-Audit)
 - [Claude Audit](Audits-Claude-Audit)
 - [Comprehensive Audit](Audits-Comprehensive-Audit)
