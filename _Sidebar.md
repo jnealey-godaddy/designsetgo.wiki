@@ -121,13 +121,8 @@
 - [Security Review 1.2.1](Audits-Security-Review-1.2.1)
 
 ### Plans
-- [2026 02 11 Icon Search Aliases Design](Plans-2026-02-11-Icon-Search-Aliases-Design)
-- [2026 02 14 Overlay Header Design](Plans-2026-02-14-Overlay-Header-Design)
-- [2026 02 15 Deactivation Block Migrator Design](Plans-2026-02-15-Deactivation-Block-Migrator-Design)
-- [2026 02 27 Product Categories Grid Design](Plans-2026-02-27-Product-Categories-Grid-Design)
-- [2026 02 27 Product Categories Grid Plan](Plans-2026-02-27-Product-Categories-Grid-Plan)
-- [2026 03 07 Icon Aliases Single Source](Plans-2026-03-07-Icon-Aliases-Single-Source)
 - [2026 04 16 Blocks Editor Ux Design](Plans-2026-04-16-Blocks-Editor-Ux-Design)
+- [2026 04 17 Theme 3 Inspector Ia](Plans-2026-04-17-Theme-3-Inspector-Ia)
 - [2026 04 17 Theme 6 Shared Authoring Primitives](Plans-2026-04-17-Theme-6-Shared-Authoring-Primitives)
 
 ---
