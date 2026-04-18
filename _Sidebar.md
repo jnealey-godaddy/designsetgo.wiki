@@ -128,6 +128,7 @@
 - [2026 02 27 Product Categories Grid Plan](Plans-2026-02-27-Product-Categories-Grid-Plan)
 - [2026 03 07 Icon Aliases Single Source](Plans-2026-03-07-Icon-Aliases-Single-Source)
 - [2026 04 16 Blocks Editor Ux Design](Plans-2026-04-16-Blocks-Editor-Ux-Design)
+- [2026 04 17 Theme 6 Shared Authoring Primitives](Plans-2026-04-17-Theme-6-Shared-Authoring-Primitives)
 
 ---
 
