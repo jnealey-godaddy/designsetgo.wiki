@@ -125,6 +125,7 @@
 - [2026 04 17 Theme 3 Inspector Ia](Plans-2026-04-17-Theme-3-Inspector-Ia)
 - [2026 04 17 Theme 6 Shared Authoring Primitives](Plans-2026-04-17-Theme-6-Shared-Authoring-Primitives)
 - [2026 04 18 Dynamic Query Block V1](Plans-2026-04-18-Dynamic-Query-Block-V1)
+- [2026 04 19 Dynamic Query V2.2 Facets](Plans-2026-04-19-Dynamic-Query-V2.2-Facets)
 
 ---
 
