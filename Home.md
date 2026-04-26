@@ -62,8 +62,10 @@ The documentation is organized into the following categories:
 API references and technical documentation:
 - [ABILITIES-API-GUIDE.md](Api-Abilities-Api-Guide) - WordPress Abilities API integration guide
 - [ABILITIES-API.md](Api-Abilities-Api) - Core Abilities API reference
+- [BLOCK-BINDINGS.md](Api-Block-Bindings) - Block Bindings API reference
 - [DRAFT-MODE-API.md](Api-Draft-Mode-Api) - Draft Mode API reference
 - [INTERACTIVE-BLOCKS.md](Api-Interactive-Blocks) - Interactive block patterns
+- [REST-API-REFERENCE.md](Api-Rest-Api-Reference) - REST API reference
 
 #### [audits/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/audits/)
 Block audits and analysis documents:
@@ -78,7 +80,7 @@ User-facing documentation for blocks:
 - [ROW.md](Blocks-Row) - Horizontal flexbox containers
 - [SECTION.md](Blocks-Section) - Vertical stacking sections
 
-**Interactive Blocks (12):**
+**Interactive Blocks (15):**
 - [ACCORDION.md](Blocks-Accordion) - Collapsible content panels
 - [TABS.md](Blocks-Tabs) - Tabbed interface with deep linking
 - [SLIDER.md](Blocks-Slider) - Image/content carousel
@@ -87,40 +89,63 @@ User-facing documentation for blocks:
 - [IMAGE-ACCORDION.md](Blocks-Image-Accordion) - Expandable image panels
 - [SCROLL-ACCORDION.md](Blocks-Scroll-Accordion) - Scroll-triggered sticky cards
 - [SCROLL-GALLERY.md](Blocks-Scroll-Gallery) - Scroll-based marquee gallery
+- [SCROLL-SLIDES.md](Blocks-Scroll-Slides) - Scroll-pinned slideshow
+- [STICKY-SECTIONS.md](Blocks-Sticky-Sections) - Card-stacking scroll effect
 - [COMPARISON-TABLE.md](Blocks-Comparison-Table) - Feature comparison tables
 - [TIMELINE.md](Blocks-Timeline) - Chronological event timelines
 - [COUNTER-GROUP.md](Blocks-Counter-Group) - Animated statistics
 - [PROGRESS-BAR.md](Blocks-Progress-Bar) - Animated progress indicators
+- [SCROLL-MARQUEE.md](Blocks-Scroll-Marquee) - Horizontal scrolling marquee
+
+**Dynamic Query (6):**
+- [QUERY.md](Blocks-Query) - Dynamic Query container block
+- [QUERY-PAGINATION.md](Blocks-Query-Pagination) - Numbered/load-more/infinite-scroll pagination
+- [QUERY-FILTER.md](Blocks-Query-Filter) - Faceted filter variations
+- [QUERY-RESULTS.md](Blocks-Query-Results) - Query results renderer
+- [QUERY-GROUP-HEADER.md](Blocks-Query-Group-Header) - Group-by header block
+- [QUERY-NO-RESULTS.md](Blocks-Query-No-Results) - Zero-result state block
+
+**Typography & Navigation:**
+- [ADVANCED-HEADING.md](Blocks-Advanced-Heading) - Multi-segment headings with independent typography
+- [BREADCRUMBS.md](Blocks-Breadcrumbs) - Navigation breadcrumbs with Schema.org
+- [TABLE-OF-CONTENTS.md](Blocks-Table-Of-Contents) - Auto-generated TOC from headings
 
 **Icon Blocks (3):**
 - [ICON.md](Blocks-Icon) - SVG icon display
 - [ICON-BUTTON.md](Blocks-Icon-Button) - Buttons with icons
 - [ICON-LIST.md](Blocks-Icon-List) - Lists with custom icons
 
-**Content/UI Blocks (7):**
+**Visual Blocks (9):**
 - [CARD.md](Blocks-Card) - Content cards with layouts
 - [PILL.md](Blocks-Pill) - Inline badges and tags
 - [DIVIDER.md](Blocks-Divider) - Content separators
 - [COUNTDOWN-TIMER.md](Blocks-Countdown-Timer) - Live countdowns
 - [BLOBS.md](Blocks-Blobs) - Organic animated shapes
-- [BREADCRUMBS.md](Blocks-Breadcrumbs) - Navigation breadcrumbs with Schema.org
-- [TABLE-OF-CONTENTS.md](Blocks-Table-Of-Contents) - Auto-generated TOC from headings
+- [DYNAMIC-IMAGE.md](Blocks-Dynamic-Image) - Dynamic image with binding support
 
-**Utility Blocks (3):**
+**Media & Location:**
+- [FIFTY-FIFTY.md](Blocks-Fifty-Fifty) - 50/50 split layout with edge-to-edge media
 - [MAP.md](Blocks-Map) - Interactive maps (OSM/Google)
+
+**Modals:**
 - [MODAL.md](Blocks-Modal) - Modal dialogs and popups
 - [MODAL-TRIGGER.md](Blocks-Modal-Trigger) - Modal trigger buttons
+
+**WooCommerce:**
+- [PRODUCT-CATEGORIES-GRID.md](Blocks-Product-Categories-Grid) - WooCommerce product categories grid
+- [PRODUCT-SHOWCASE-HERO.md](Blocks-Product-Showcase-Hero) - WooCommerce product showcase hero
 
 **Forms (1):**
 - [FORM-BUILDER.md](Blocks-Form-Builder) - Complete form system (11 field types)
 
 #### [extensions/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/extensions/)
-Documentation for all 15 block extensions that enhance any WordPress block:
+Documentation for all 16 block extensions that enhance any WordPress block:
 
 **Animation & Effects:**
 - [BLOCK-ANIMATIONS.md](Extensions-Block-Animations) - Entrance/exit animations
 - [ANIMATION.md](Extensions-Animation) - Animation framework (advanced)
 - [REVEAL-CONTROL.md](Extensions-Reveal-Control) - Hover reveal effects
+- [HOVER-EFFECTS.md](Extensions-Hover-Effects) - Animated hover interactions
 
 **Scroll Effects:**
 - [SCROLL-PARALLAX.md](Extensions-Scroll-Parallax) - Vertical/horizontal parallax
@@ -139,8 +164,13 @@ Documentation for all 15 block extensions that enhance any WordPress block:
 
 **Responsive & Styling:**
 - [RESPONSIVE-VISIBILITY.md](Extensions-Responsive-Visibility) - Device-based visibility
+- [CONDITIONAL-VISIBILITY.md](Extensions-Conditional-Visibility) - Conditional block visibility (meta, taxonomy, auth, index)
 - [CUSTOM-CSS.md](Extensions-Custom-Css) - Custom CSS per block
+- [STYLE-BINDING.md](Extensions-Style-Binding) - CSS property bindings to dynamic data
+- [SVG-PATTERNS.md](Extensions-Svg-Patterns) - 31 SVG background patterns
 - [TEXT-ALIGNMENT-INHERITANCE.md](Extensions-Text-Alignment-Inheritance) - Alignment inheritance
+- [DYNAMIC-TAGS.md](Extensions-Dynamic-Tags) - Bind block text/links/images to live data
+- [DRAFT-MODE.md](Extensions-Draft-Mode) - Draft content visibility control
 
 #### [compliance/](https://github.com/jnealey-godaddy/designsetgo/tree/main/docs/compliance/)
 Accessibility and compliance documentation:
@@ -355,14 +385,16 @@ See [BLOCK-TEMPLATE-EDIT.js](https://github.com/jnealey-godaddy/designsetgo/blob
 ## 📊 Project Statistics
 
 ### Block Count
-- **Total blocks**: 48 (across 6 categories)
-- **Container blocks**: 3 (Row, Section, Grid)
+- **Total blocks**: 53 (across 8+ categories)
+- **Layout blocks**: 3 (Row, Section, Grid)
 - **Form blocks**: 13 (Form Builder + 11 field types)
-- **Interactive blocks**: 12 (Accordion, Tabs, Slider, Flip Card, Reveal, Scroll Accordion, Image Accordion, Counter Group, Progress Bar, Scroll Marquee, Comparison Table, Timeline)
-- **Content/UI blocks**: 10 (Icon, Icon Button, Icon List, Card, Pill, Divider, Countdown Timer, Blobs, Breadcrumbs, Table of Contents)
-- **Modal blocks**: 2 (Modal, Modal Trigger)
-- **Location blocks**: 1 (Map)
-- **Extensions**: 15
+- **Interactive blocks**: 15 (Tabs, Accordion, Modal, Modal Trigger, Flip Card, Slider, Scroll Slides, Sticky Sections, Scroll Marquee, Scroll Accordion, Image Accordion, Counter Group, Progress Bar, Comparison Table, Timeline)
+- **Dynamic Query blocks**: 6 (Query, Pagination, Filter, Results, Group Header, No Results)
+- **Typography & Navigation**: 3 (Advanced Heading, Breadcrumbs, Table of Contents)
+- **Visual blocks**: 9 (500+ Icons, Icon Button, Icon List, Pills, Cards, Dividers, Countdown, Blobs, Dynamic Image)
+- **Media & Location**: 2 (Fifty Fifty, Map)
+- **WooCommerce blocks**: 2 (Product Categories Grid, Product Showcase Hero)
+- **Extensions**: 16
 
 ### Code Quality
 - **Color controls**: 100% modern (all blocks using ColorGradientSettingsDropdown)
@@ -414,8 +446,8 @@ When you discover new patterns or best practices:
 
 ---
 
-**Last Updated**: 2026-02-06
-**Plugin Version**: 1.4.1
+**Last Updated**: 2026-04-26
+**Plugin Version**: 2.1.0
 **WordPress Compatibility**: 6.7+
 
 ---
