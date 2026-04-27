@@ -98,6 +98,7 @@
 - [Block Development Best Practices Comprehensive](Guides-Block-Development-Best-Practices-Comprehensive)
 - [Block Exclusion Guide](Guides-Block-Exclusion-Guide)
 - [Control Reorganization](Guides-Control-Reorganization)
+- [Deploying To Wordpress Org](Guides-Deploying-To-Wordpress-Org)
 - [Design System](Guides-Design-System)
 - [Wordpress Block Editor Best Practices](Guides-Wordpress-Block-Editor-Best-Practices)
 
