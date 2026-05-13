@@ -153,6 +153,7 @@
 - [2026 04 20 Dynamic Query V2.5 Advanced Filters](Plans-2026-04-20-Dynamic-Query-V2.5-Advanced-Filters)
 - [2026 04 21 Query Block Onboarding](Plans-2026-04-21-Query-Block-Onboarding)
 - [2026 04 21 Query Capable Layout Blocks Design](Plans-2026-04-21-Query-Capable-Layout-Blocks-Design)
+- [2026 04 27 Block Roadmap Ideas](Plans-2026-04-27-Block-Roadmap-Ideas)
 
 ---
 
