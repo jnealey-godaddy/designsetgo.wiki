@@ -154,6 +154,7 @@
 - [2026 04 21 Query Block Onboarding](Plans-2026-04-21-Query-Block-Onboarding)
 - [2026 04 21 Query Capable Layout Blocks Design](Plans-2026-04-21-Query-Capable-Layout-Blocks-Design)
 - [2026 04 27 Block Roadmap Ideas](Plans-2026-04-27-Block-Roadmap-Ideas)
+- [2026 06 22 Includes Restructure](Plans-2026-06-22-Includes-Restructure)
 
 ---
 
