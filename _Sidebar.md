@@ -125,6 +125,7 @@
 - [Text Style](Formats-Text-Style)
 
 ### Testing
+- [Manual Qa Guide](Testing-Manual-Qa-Guide)
 - [Testing](Testing-Testing)
 - [Testing Abilities Api](Testing-Testing-Abilities-Api)
 
@@ -156,6 +157,11 @@
 - [2026 04 27 Block Roadmap Ideas](Plans-2026-04-27-Block-Roadmap-Ideas)
 - [2026 06 22 Includes Restructure](Plans-2026-06-22-Includes-Restructure)
 - [2026 07 01 Shape Divider Theme Inheritance](Plans-2026-07-01-Shape-Divider-Theme-Inheritance)
+
+### Reviews
+- [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
+- [2026 04 20 10 00 Review](Reviews-2026-04-20-10-00-Review)
+- [2026 07 02 Block Authorability Audit](Reviews-2026-07-02-Block-Authorability-Audit)
 
 ---
 
