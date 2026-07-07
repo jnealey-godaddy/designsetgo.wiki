@@ -159,6 +159,7 @@
 - [2026 07 01 Shape Divider Theme Inheritance](Plans-2026-07-01-Shape-Divider-Theme-Inheritance)
 - [2026 07 02 Icon Block Dynamic Render Pilot](Plans-2026-07-02-Icon-Block-Dynamic-Render-Pilot)
 - [2026 07 06 Section Style Variations Fse Design](Plans-2026-07-06-Section-Style-Variations-Fse-Design)
+- [2026 07 06 Section Styles Editor Preview](Plans-2026-07-06-Section-Styles-Editor-Preview)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
