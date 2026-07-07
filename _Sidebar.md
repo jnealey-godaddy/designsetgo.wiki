@@ -164,6 +164,7 @@
 - [2026 07 06 Section Styles Editor Preview](Plans-2026-07-06-Section-Styles-Editor-Preview)
 - [2026 07 07 Row Grid Overlay Hover Parity Design](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Design)
 - [2026 07 07 Row Grid Overlay Hover Parity Plan](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Plan)
+- [2026 07 07 Svg Pattern Theme Inheritance](Plans-2026-07-07-Svg-Pattern-Theme-Inheritance)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
