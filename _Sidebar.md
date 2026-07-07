@@ -162,6 +162,8 @@
 - [2026 07 06 Section Divider Block Design](Plans-2026-07-06-Section-Divider-Block-Design)
 - [2026 07 06 Section Style Variations Fse Design](Plans-2026-07-06-Section-Style-Variations-Fse-Design)
 - [2026 07 06 Section Styles Editor Preview](Plans-2026-07-06-Section-Styles-Editor-Preview)
+- [2026 07 07 Row Grid Overlay Hover Parity Design](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Design)
+- [2026 07 07 Row Grid Overlay Hover Parity Plan](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Plan)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
