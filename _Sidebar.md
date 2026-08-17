@@ -168,6 +168,8 @@
 - [2026 07 21 Conditional And Dup Label Sourcing](Plans-2026-07-21-Conditional-And-Dup-Label-Sourcing)
 - [2026 07 23 Theme Block Type Animation Defaults](Plans-2026-07-23-Theme-Block-Type-Animation-Defaults)
 - [2026 07 23 Theme Block Type Animation Defaults Implementation](Plans-2026-07-23-Theme-Block-Type-Animation-Defaults-Implementation)
+- [2026 08 16 Chart Block](Plans-2026-08-16-Chart-Block)
+- [2026 08 16 Greenshift Gap Roadmap](Plans-2026-08-16-Greenshift-Gap-Roadmap)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
