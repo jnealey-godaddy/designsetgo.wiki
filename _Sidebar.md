@@ -171,6 +171,7 @@
 - [2026 08 16 Chart Block](Plans-2026-08-16-Chart-Block)
 - [2026 08 16 Greenshift Gap Roadmap](Plans-2026-08-16-Greenshift-Gap-Roadmap)
 - [2026 08 17 Woocommerce Surface](Plans-2026-08-17-Woocommerce-Surface)
+- [2026 08 24 Star Rating Block](Plans-2026-08-24-Star-Rating-Block)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
