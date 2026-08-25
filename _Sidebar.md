@@ -134,6 +134,7 @@
 - [Troubleshooting](Troubleshooting-Troubleshooting)
 
 ### Audits
+- [Abilities Verification](Audits-Abilities-Verification)
 - [Antigravity Audit](Audits-Antigravity-Audit)
 - [Block Editor Uiux Audit](Audits-Block-Editor-Uiux-Audit)
 - [Card Block Audit](Audits-Card-Block-Audit)
