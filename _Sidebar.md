@@ -174,6 +174,7 @@
 - [2026 08 17 Woocommerce Surface](Plans-2026-08-17-Woocommerce-Surface)
 - [2026 08 24 Loop Carousel](Plans-2026-08-24-Loop-Carousel)
 - [2026 08 24 Star Rating Block](Plans-2026-08-24-Star-Rating-Block)
+- [2026 09 09 Audit Remediation](Plans-2026-09-09-Audit-Remediation)
 
 ### Reviews
 - [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
