@@ -125,6 +125,8 @@
 - [Text Style](Formats-Text-Style)
 
 ### Testing
+- [E2e Lifecycle](Testing-E2e-Lifecycle)
+- [Form Select I18n](Testing-Form-Select-I18n)
 - [Manual Qa Guide](Testing-Manual-Qa-Guide)
 - [Testing](Testing-Testing)
 - [Testing Abilities Api](Testing-Testing-Abilities-Api)
