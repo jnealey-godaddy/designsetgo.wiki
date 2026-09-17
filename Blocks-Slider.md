@@ -822,10 +822,9 @@ A: Select the Slider block and in the toolbar, choose "Full Width" alignment. Or
 **General Documentation:**
 - [Block Development Best Practices](Guides-Block-Development-Best-Practices-Comprehensive)
 - [Accessibility Guide](Compliance-Accessibility-Color-Contrast-Guide)
-- [FSE Compatibility Guide](../FSE-COMPATIBILITY-GUIDE.md)
+- [FSE Compatibility Guide](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/docs/FSE-COMPATIBILITY-GUIDE.md)
 
 **Related Blocks:**
-- [Slide Block](SLIDE.md) - Individual slide configuration
 
 ---
 

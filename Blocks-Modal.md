@@ -27,7 +27,7 @@ The **Modal Block** allows you to create accessible, highly customizable modal d
 
 ## ⚙️ Settings & Configuration
 
-### Modal Settings Panel
+### Settings
 - **Modal ID**: Unique identifier (Required).
 - **Allow Hash Trigger**: Enable opening via URL hash (e.g., `site.com/#modal-id`).
 - **Update URL on Open**: Updates browser URL when opened.

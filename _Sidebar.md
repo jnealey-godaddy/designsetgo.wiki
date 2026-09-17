@@ -3,7 +3,6 @@
 ### Getting Started
 - [Architecture](Architecture)
 - [Getting Started](Getting-Started)
-- [Troubleshooting](Troubleshooting)
 
 ### Blocks
 - [Accordion](Blocks-Accordion)
@@ -11,6 +10,7 @@
 - [Blobs](Blocks-Blobs)
 - [Breadcrumbs](Blocks-Breadcrumbs)
 - [Card](Blocks-Card)
+- [Chart](Blocks-Chart)
 - [Comparison Table](Blocks-Comparison-Table)
 - [Countdown Timer](Blocks-Countdown-Timer)
 - [Counter Group](Blocks-Counter-Group)
@@ -20,6 +20,7 @@
 - [Flip Card](Blocks-Flip-Card)
 - [Form Builder](Blocks-Form-Builder)
 - [Grid](Blocks-Grid)
+- [Hotspot](Blocks-Hotspot)
 - [Icon](Blocks-Icon)
 - [Icon Button](Blocks-Icon-Button)
 - [Icon List](Blocks-Icon-List)
@@ -30,10 +31,6 @@
 - [Modal Auto Triggers](Blocks-Modal-Auto-Triggers)
 - [Modal Fse Compatibility](Blocks-Modal-Fse-Compatibility)
 - [Modal Gallery Navigation](Blocks-Modal-Gallery-Navigation)
-- [Modal Next Phase](Blocks-Modal-Next-Phase)
-- [Modal Performance Fixes](Blocks-Modal-Performance-Fixes)
-- [Modal Security Audit](Blocks-Modal-Security-Audit)
-- [Modal Security Fixes Summary](Blocks-Modal-Security-Fixes-Summary)
 - [Modal Trigger](Blocks-Modal-Trigger)
 - [Pill](Blocks-Pill)
 - [Product Categories Grid](Blocks-Product-Categories-Grid)
@@ -45,21 +42,21 @@
 - [Query No Results](Blocks-Query-No-Results)
 - [Query Pagination](Blocks-Query-Pagination)
 - [Query Results](Blocks-Query-Results)
-- [Reveal](Blocks-Reveal)
 - [Row](Blocks-Row)
 - [Scroll Accordion](Blocks-Scroll-Accordion)
-- [Scroll Gallery](Blocks-Scroll-Gallery)
 - [Scroll Marquee](Blocks-Scroll-Marquee)
 - [Scroll Slides](Blocks-Scroll-Slides)
 - [Section](Blocks-Section)
+- [Section Divider](Blocks-Section-Divider)
 - [Slider](Blocks-Slider)
+- [Star Rating](Blocks-Star-Rating)
 - [Sticky Sections](Blocks-Sticky-Sections)
 - [Table Of Contents](Blocks-Table-Of-Contents)
 - [Tabs](Blocks-Tabs)
+- [Text Path](Blocks-Text-Path)
 - [Timeline](Blocks-Timeline)
 
 ### Extensions
-- [Animation](Extensions-Animation)
 - [Background Video](Extensions-Background-Video)
 - [Block Animations](Extensions-Block-Animations)
 - [Clickable Group](Extensions-Clickable-Group)
@@ -97,25 +94,14 @@
 - [Block Controls Organization](Guides-Block-Controls-Organization)
 - [Block Development Best Practices Comprehensive](Guides-Block-Development-Best-Practices-Comprehensive)
 - [Block Exclusion Guide](Guides-Block-Exclusion-Guide)
-- [Control Reorganization](Guides-Control-Reorganization)
 - [Deploying To Wordpress Org](Guides-Deploying-To-Wordpress-Org)
 - [Design System](Guides-Design-System)
-- [Wordpress Block Editor Best Practices](Guides-Wordpress-Block-Editor-Best-Practices)
 
 ### Patterns
 - [Color Controls Pattern](Patterns-Color-Controls-Pattern)
 - [Custom Css Filters](Patterns-Custom-Css-Filters)
 - [Performance Css Strategy](Patterns-Performance-Css-Strategy)
-- [Width Css Strategy Implementation](Patterns-Width-Css-Strategy-Implementation)
 - [Width Layout Patterns](Patterns-Width-Layout-Patterns)
-
-### Planning & Roadmap
-- [Block Extension Strategy](Planning-Block-Extension-Strategy)
-- [Blocks Future Ideas](Planning-Blocks-Future-Ideas)
-- [Blocks Roadmap](Planning-Blocks-Roadmap)
-- [Extension Vs Custom Blocks](Planning-Extension-Vs-Custom-Blocks)
-- [Jtbd](Planning-Jtbd)
-- [Roadmap](Planning-Roadmap)
 
 ### Compliance
 - [Accessibility Color Contrast Guide](Compliance-Accessibility-Color-Contrast-Guide)
@@ -127,7 +113,6 @@
 ### Testing
 - [E2e Lifecycle](Testing-E2e-Lifecycle)
 - [Form Select I18n](Testing-Form-Select-I18n)
-- [Manual Qa Guide](Testing-Manual-Qa-Guide)
 - [Testing](Testing-Testing)
 - [Testing Abilities Api](Testing-Testing-Abilities-Api)
 
@@ -137,50 +122,32 @@
 
 ### Audits
 - [Abilities Verification](Audits-Abilities-Verification)
-- [Antigravity Audit](Audits-Antigravity-Audit)
 - [Block Editor Uiux Audit](Audits-Block-Editor-Uiux-Audit)
 - [Card Block Audit](Audits-Card-Block-Audit)
-- [Claude Audit](Audits-Claude-Audit)
-- [Comprehensive Audit](Audits-Comprehensive-Audit)
-- [Cursor Audit](Audits-Cursor-Audit)
 - [Scroll Accordion Stacking Notes](Audits-Scroll-Accordion-Stacking-Notes)
-- [Security Review 1.2.1](Audits-Security-Review-1.2.1)
 
 ### Plans
 - [2026 04 16 Blocks Editor Ux Design](Plans-2026-04-16-Blocks-Editor-Ux-Design)
 - [2026 04 17 Theme 3 Inspector Ia](Plans-2026-04-17-Theme-3-Inspector-Ia)
-- [2026 04 17 Theme 6 Shared Authoring Primitives](Plans-2026-04-17-Theme-6-Shared-Authoring-Primitives)
-- [2026 04 18 Dynamic Query Block V1](Plans-2026-04-18-Dynamic-Query-Block-V1)
-- [2026 04 19 Dynamic Query V2.2 Facets](Plans-2026-04-19-Dynamic-Query-V2.2-Facets)
-- [2026 04 19 Dynamic Query V2.3 Nested](Plans-2026-04-19-Dynamic-Query-V2.3-Nested)
-- [2026 04 20 Dynamic Query V2.4 Bindings](Plans-2026-04-20-Dynamic-Query-V2.4-Bindings)
-- [2026 04 20 Dynamic Query V2.5 Advanced Filters](Plans-2026-04-20-Dynamic-Query-V2.5-Advanced-Filters)
 - [2026 04 21 Query Block Onboarding](Plans-2026-04-21-Query-Block-Onboarding)
 - [2026 04 21 Query Capable Layout Blocks Design](Plans-2026-04-21-Query-Capable-Layout-Blocks-Design)
 - [2026 04 27 Block Roadmap Ideas](Plans-2026-04-27-Block-Roadmap-Ideas)
-- [2026 06 22 Includes Restructure](Plans-2026-06-22-Includes-Restructure)
 - [2026 07 01 Shape Divider Theme Inheritance](Plans-2026-07-01-Shape-Divider-Theme-Inheritance)
 - [2026 07 02 Icon Block Dynamic Render Pilot](Plans-2026-07-02-Icon-Block-Dynamic-Render-Pilot)
-- [2026 07 06 Section Divider Block](Plans-2026-07-06-Section-Divider-Block)
 - [2026 07 06 Section Divider Block Design](Plans-2026-07-06-Section-Divider-Block-Design)
 - [2026 07 06 Section Style Variations Fse Design](Plans-2026-07-06-Section-Style-Variations-Fse-Design)
 - [2026 07 06 Section Styles Editor Preview](Plans-2026-07-06-Section-Styles-Editor-Preview)
 - [2026 07 07 Row Grid Overlay Hover Parity Design](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Design)
-- [2026 07 07 Row Grid Overlay Hover Parity Plan](Plans-2026-07-07-Row-Grid-Overlay-Hover-Parity-Plan)
-- [2026 07 07 Svg Pattern Theme Inheritance](Plans-2026-07-07-Svg-Pattern-Theme-Inheritance)
 - [2026 07 21 Conditional And Dup Label Sourcing](Plans-2026-07-21-Conditional-And-Dup-Label-Sourcing)
 - [2026 07 23 Theme Block Type Animation Defaults](Plans-2026-07-23-Theme-Block-Type-Animation-Defaults)
-- [2026 07 23 Theme Block Type Animation Defaults Implementation](Plans-2026-07-23-Theme-Block-Type-Animation-Defaults-Implementation)
 - [2026 08 16 Chart Block](Plans-2026-08-16-Chart-Block)
 - [2026 08 16 Greenshift Gap Roadmap](Plans-2026-08-16-Greenshift-Gap-Roadmap)
 - [2026 08 17 Woocommerce Surface](Plans-2026-08-17-Woocommerce-Surface)
 - [2026 08 24 Loop Carousel](Plans-2026-08-24-Loop-Carousel)
 - [2026 08 24 Star Rating Block](Plans-2026-08-24-Star-Rating-Block)
-- [2026 09 09 Audit Remediation](Plans-2026-09-09-Audit-Remediation)
+- [Readme](Plans-Readme)
 
 ### Reviews
-- [2026 04 19 09 04 Review](Reviews-2026-04-19-09-04-Review)
-- [2026 04 20 10 00 Review](Reviews-2026-04-20-10-00-Review)
 - [2026 07 02 Block Authorability Audit](Reviews-2026-07-02-Block-Authorability-Audit)
 
 ---

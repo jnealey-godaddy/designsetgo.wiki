@@ -32,7 +32,7 @@
 
 ### ✅ Issue #4: Extension Duplicates Native Attributes
 **Status:** RESOLVED
-**Fix:** Excluded container blocks from [max-width extension](https://github.com/jnealey-godaddy/designsetgo/blob/main/docs/src/extensions/max-width/index.js:37-39)
+**Fix:** Excluded container blocks from [max-width extension](https://github.com/jnealey-godaddy/designsetgo/blob/main/src/extensions/max-width/index.js#L37-L39)
 **Impact:** No duplicate controls, extension preserved for future blocks
 
 ### ✅ Issue #5: Editor/Frontend Parity
@@ -282,7 +282,7 @@ When containers nest, the inner container should:
       "type": "flex",
       "orientation": "horizontal",
       "justifyContent": "left",
-      "flexWrap": "wrap"
+      "flexWrap": "nowrap"
     }
   }
 }
@@ -376,7 +376,7 @@ if (blockProps.style?.gap) {
 const innerStyle = {
     display: 'flex',                              // Manual
     justifyContent: layout?.justifyContent || 'left',  // Manual
-    flexWrap: layout?.flexWrap || 'wrap',         // Manual
+    flexWrap: layout?.flexWrap || 'nowrap',       // Manual
     ...(gapValue && { gap: gapValue }),           // Manual conversion
 };
 ```
@@ -797,7 +797,7 @@ const blocksNeedingWidth = [
 const innerStyle = {
     display: 'flex',
     justifyContent: layout?.justifyContent || 'left',
-    flexWrap: layout?.flexWrap || 'wrap',
+    flexWrap: layout?.flexWrap || 'nowrap',
     gap: gapValue,
 };
 ```
@@ -1057,9 +1057,8 @@ Row (alignfull, constrainWidth: false)
 ## Resources
 
 **Related Documentation:**
-- [BLOCK-SUPPORTS-AUDIT.md](BLOCK-SUPPORTS-AUDIT.md) - Comprehensive audit of block supports usage
 - [BLOCK-CONTROLS-ORGANIZATION.md](Guides-Block-Controls-Organization) - Inspector controls organization
-- [CLAUDE.md](../.claude/CLAUDE.md) - Main development guide
+- [CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md) - Main development guide
 
 **WordPress Resources:**
 - [Block Supports API](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-supports/)
@@ -1078,7 +1077,7 @@ Row (alignfull, constrainWidth: false)
 
 ---
 
-**Questions?** See [CLAUDE.md](../.claude/CLAUDE.md) or [BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md](Guides-Block-Development-Best-Practices-Comprehensive)
+**Questions?** See [CLAUDE.md](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/CLAUDE.md) or [BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md](Guides-Block-Development-Best-Practices-Comprehensive)
 
 ---
 

@@ -2,6 +2,8 @@
 
 **Quick access summary of [BLOCK-DEVELOPMENT-BEST-PRACTICES-COMPREHENSIVE.md](Guides-Block-Development-Best-Practices-Comprehensive)**
 
+> **Superseded pattern below:** the non-color `PanelBody` examples in this doc predate the Theme 3 Inspector IA. Current blocks wrap every custom control in `<DsgoInspectorPanel>` / `<DsgoInspectorPanel.Item>` instead of a bare `PanelBody` — see `../../.claude/CLAUDE.md` ("Inspector IA (Theme 3)"). The `PanelColorSettings` → `ColorGradientSettingsDropdown` guidance below is still current.
+
 ---
 
 ## Critical Rules (MUST Follow)
@@ -678,7 +680,7 @@ __('Hello', 'designsetgo')
 
 **Our Documentation:**
 - [Complete Best Practices Guide](Guides-Block-Development-Best-Practices-Comprehensive)
-- [Container Block Refactoring Lessons](Guides-Wordpress-Block-Editor-Best-Practices)
+- [Declarative Styling / useInnerBlocksProps Lessons](https://github.com/jnealey-godaddy/designsetgo/blob/main/.claude/docs/EDITOR-STYLING-GUIDE.md)
 
 ---
 

@@ -490,8 +490,6 @@ register_block_pattern_category(
 
 - [Modal Auto-Triggers](Blocks-Modal-Auto-Triggers)
 - [Modal Gallery Navigation](Blocks-Modal-Gallery-Navigation)
-- [Modal Next Phase Plan](Blocks-Modal-Next-Phase)
-- [Block Supports Audit](BLOCK-SUPPORTS-AUDIT.md)
 
 ---
 
