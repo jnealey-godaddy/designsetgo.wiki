@@ -145,6 +145,8 @@
 - [2026 08 17 Woocommerce Surface](Plans-2026-08-17-Woocommerce-Surface)
 - [2026 08 24 Loop Carousel](Plans-2026-08-24-Loop-Carousel)
 - [2026 08 24 Star Rating Block](Plans-2026-08-24-Star-Rating-Block)
+- [2026 09 17 Abilities Drift Prevention](Plans-2026-09-17-Abilities-Drift-Prevention)
+- [2026 09 17 Abilities Drift Prevention Implementation](Plans-2026-09-17-Abilities-Drift-Prevention-Implementation)
 - [Readme](Plans-Readme)
 
 ### Reviews
