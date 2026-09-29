@@ -151,7 +151,6 @@
 
 ### Reviews
 - [2026 07 02 Block Authorability Audit](Reviews-2026-07-02-Block-Authorability-Audit)
-- [2026 09 25 Turnstile Verification Finding](Reviews-2026-09-25-Turnstile-Verification-Finding)
 
 ---
 
