@@ -154,6 +154,7 @@
 ### Reviews
 - [2026 07 02 Block Authorability Audit](Reviews-2026-07-02-Block-Authorability-Audit)
 - [2026 09 29 Regression Fixes](Reviews-2026-09-29-Regression-Fixes)
+- [2026 09 29 Release 2.9.0](Reviews-2026-09-29-Release-2.9.0)
 - [2026 09 29 Release Fixes](Reviews-2026-09-29-Release-Fixes)
 
 ---
