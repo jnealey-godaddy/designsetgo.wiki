@@ -147,11 +147,13 @@
 - [2026 08 24 Star Rating Block](Plans-2026-08-24-Star-Rating-Block)
 - [2026 09 17 Abilities Drift Prevention](Plans-2026-09-17-Abilities-Drift-Prevention)
 - [2026 09 17 Abilities Drift Prevention Implementation](Plans-2026-09-17-Abilities-Drift-Prevention-Implementation)
+- [2026 09 29 Existing User Regression Fixes](Plans-2026-09-29-Existing-User-Regression-Fixes)
 - [2026 09 29 Release Preflight Fixes](Plans-2026-09-29-Release-Preflight-Fixes)
 - [Readme](Plans-Readme)
 
 ### Reviews
 - [2026 07 02 Block Authorability Audit](Reviews-2026-07-02-Block-Authorability-Audit)
+- [2026 09 29 Regression Fixes](Reviews-2026-09-29-Regression-Fixes)
 - [2026 09 29 Release Fixes](Reviews-2026-09-29-Release-Fixes)
 
 ---
