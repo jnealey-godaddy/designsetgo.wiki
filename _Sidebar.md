@@ -159,6 +159,8 @@
 - [2026 09 29 Regression Fixes](Reviews-2026-09-29-Regression-Fixes)
 - [2026 09 29 Release 2.9.0](Reviews-2026-09-29-Release-2.9.0)
 - [2026 09 29 Release Fixes](Reviews-2026-09-29-Release-Fixes)
+- [2026 10 19 Bug Hunt](Reviews-2026-10-19-Bug-Hunt)
+- [2026 10 20 Bug Hunt Round 2](Reviews-2026-10-20-Bug-Hunt-Round-2)
 
 ---
 
